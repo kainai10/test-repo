@@ -1,0 +1,1404 @@
+[
+  {
+    "id": "apple",
+    "name": "Apple",
+    "lane": "bay",
+    "one": "家具・什器の経験を名指しで求める求人あり。週3出社でクパチーノに通える",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "クパチーノ・サニーベール（車で約1.5時間）",
+    "jp": "",
+    "what": "iPhoneやMacを作るハードウェア最大手。工業デザイン部門はCMF（色・素材・仕上げ）や試作まで社内で持ち、2026年に再編（3月に新しいID担当VP、9月にジョン・ターナスがCEO就任）、家具デザイナーも採用したと報じられた。新しいSoftGoods（布・シリコンなど柔らかい素材の製品）部門も採用が活発。",
+    "jobs": [
+      {
+        "t": "Fixture Designer – Retail, Event, & Channel Product Design",
+        "loc": "SF Bay Area",
+        "type": "ハイブリッド",
+        "pay": "$184.7K–324.8K",
+        "date": "2026-11-19掲載",
+        "url": "https://jobs.apple.com/en-us/details/200696069/fixture-designer-retail-event-channel-product-design"
+      },
+      {
+        "t": "Operations Program Manager, SoftGoods",
+        "loc": "Cupertino, CA",
+        "type": "ハイブリッド",
+        "pay": "$133.5K–246.2K",
+        "date": "2026-12-15掲載",
+        "url": "https://jobs.apple.com/en-us/details/200698378/operations-program-manager-softgoods"
+      },
+      {
+        "t": "Global Supply Manager, SoftGoods",
+        "loc": "Cupertino, CA",
+        "type": "ハイブリッド",
+        "pay": "$133.5K–246.2K",
+        "date": "2026-11-03掲載",
+        "url": "https://jobs.apple.com/en-us/details/200693238/global-supply-manager-softgoods"
+      },
+      {
+        "t": "Computational Designers: Industrial Design Group",
+        "loc": "Cupertino, CA",
+        "type": "ハイブリッド",
+        "pay": "$150.4K–277.6K",
+        "date": "2025-04-22掲載（常時募集）",
+        "url": "https://jobs.apple.com/en-us/details/200600519/computational-designers-industrial-design-group"
+      },
+      {
+        "t": "Prototyping and Fabrication Specialist",
+        "loc": "Sunnyvale, CA",
+        "type": "出社",
+        "pay": "$51.19–89.84/時",
+        "date": "2026-12-16掲載",
+        "url": "https://jobs.apple.com/en-us/details/200700543/prototyping-and-fabrication-specialist"
+      }
+    ],
+    "policy": "本社系社員は週3日（月・火・木）出社。2022年9月開始の規則で、2023年には出社状況の管理も報じられた（MacRumors）。2026年の変更報道は見つからず、チームごとの日数は求人に書かれていない。IDスタジオの事務職は「週5日出社」と明記（2026年12月の求人）。各求人の「ハイブリッド」表示はこの全社ルールからの推定。",
+    "sites": "クパチーノ・サニーベール・ミルピタス（ベイエリア）。ハード系の求人はオースティン、ロサンゼルス、サンディエゴ、シアトル、ボルダー（CO）にも出ている（2026年12月時点）。",
+    "after": "ID・店舗什器・SoftGoodsのチームはクパチーノ中心で、引越し後のリモート継続は期待しにくい。オースティン・LA・サンディエゴ・シアトル・ボルダーのハード／オペレーション部門への社内異動が現実的な道。",
+    "process": "ID・模型系は作品集（ポートフォリオ）必須。EPM（技術系プログラム管理）やPDE（製品設計エンジニア）は工学士が最低条件なので紹介経由以外は避け、Ops PM（学士なら専攻不問）、GSM（調達担当、学位は優遇のみ）、Fixture Designer（建築・美術など「関連分野」可）、Computational Designer（「または同等の経験」可）を優先する。",
+    "risk": "社会学の学士のため採用担当の一次選考で落ちる恐れがあり、スタジオ・ラボ職は週5日出社に近い可能性（2026年の出社ルールは未確認）。",
+    "pitch": "Fixture Designerには家具ライン（500台超）、建築照明・インスタレーション、木・陶磁器・ガラス・金属のDFM（量産を考えた設計）、日中のOEM/JDM（委託製造先）工場との調整を前面に。SoftGoodsのOps PM・GSMには、中国の家具工場で開発プロセスを立ち上げた経験と中国語・日本語での仕入先対応を。",
+    "sources": [
+      "https://jobs.apple.com/en-us/details/200696069/fixture-designer-retail-event-channel-product-design",
+      "https://jobs.apple.com/en-us/search?team=industrial-design-DESGN-ID",
+      "https://jobs.apple.com/en-us/search?key=softgoods&location=united-states-USA&sort=relevance",
+      "https://www.macrumors.com/2022/08/15/apple-employees-return-to-office-september-5/?Bibblio_source=true",
+      "https://thenextweb.com/news/apple-design-team-crisis-ternus-ceo-rebuild"
+    ]
+  },
+  {
+    "id": "logitech",
+    "name": "Logitech",
+    "lane": "bay",
+    "one": "「週2〜3日出社」を明記し、多くの職がリモート可と公言。デザイン調整PMや調達職",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サンノゼ（車で約1.5時間）",
+    "jp": "",
+    "what": "マウス・キーボード・Web会議機器などのPC周辺機器大手（本社はスイスのローザンヌとサンノゼ）。サンノゼにデザインセンターがある。2025〜26年の業績や人員削減はノートで未調査。",
+    "jobs": [
+      {
+        "t": "Global Sourcing Manager",
+        "loc": "San Jose, CA",
+        "type": "ハイブリッド",
+        "pay": "$116K–152K",
+        "date": "2026-10頃掲載",
+        "url": "https://www.builtinsf.com/job/global-sourcing-manager/11588972"
+      },
+      {
+        "t": "Creative & Design, Senior Project Manager",
+        "loc": "San Jose, CA",
+        "type": "ハイブリッド",
+        "pay": "$109.2K–158.3K",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.tealhq.com/job/senior-project-manager_7ea1a9ff71f38e922e203653c95af1e5cc64a"
+      },
+      {
+        "t": "Senior Structural Packaging Designer",
+        "loc": "San Jose, CA（ベイエリア在住者のみ）",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://diversity.usnlx.com/san-jose-ca/senior-structural-packaging-designer/2AB69418F483424A9BAA66F53F117130/job/"
+      },
+      {
+        "t": "Sr. Industrial Designer (Personal Workspace Solutions)",
+        "loc": "2拠点（詳細不明）",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://builtin.com/job/sr-industrial-designer/9135267"
+      }
+    ],
+    "policy": "サンノゼの求人は「ハイブリッド、サンノゼ事務所に週2〜3日出社」と明記（Built In SF、2026年）。2026年6月25日の公式ブログで「多くの職はほとんどの場所からリモート可能」と説明。2024年時点でも出社命令はなく、チームごとの「集まる日」方式だった（Fortune）。",
+    "sites": "サンノゼ（米国の中心拠点）。他の米国デザイン・技術拠点はノートで未確認。ID職はアイルランド（コーク）や台湾（新竹）にもある。",
+    "after": "会社として「多くの職はリモート可」と言っているので、引越し後のリモート切り替えを面接で確認・交渉する価値が高い。ただし包装デザイン職のように「ベイエリア在住者のみ」と書く求人もある。",
+    "process": "公式の求人サイト（Workday）は読めず、上の求人は求人サイト経由の情報。技術職の一部（Principal Mechanical Engineer）は機械工学士と、アジアの委託製造先とのやり取りが条件。",
+    "risk": "給与はApple・Google・Ouraより低めで、「ベイエリア在住」条件でモントレーの住所が不利になる恐れ。",
+    "pitch": "Creative & Design PMには「ID→CMF（色・素材・仕上げ）→工場への引き渡しを回してきたデザインPM」として。調達職には中国・日本での仕入先開拓、中国語、コスト交渉の実績を。",
+    "sources": [
+      "https://www.builtinsf.com/job/global-sourcing-manager/11588972",
+      "https://www.logitech.com/blog/2026/06/25/working-from-home-at-logitech-everyday-routines-and-must-have-gear/",
+      "https://fortune.com/2024/04/23/logitech-hybrid-work-office-design-remote-webcam/",
+      "https://www.builtinsf.com/job/principal-mechanical-engineer-video-collaboration/12279872"
+    ]
+  },
+  {
+    "id": "joby",
+    "name": "Joby Aviation",
+    "lane": "bay",
+    "one": "マリーナ工場まで車で約15分。色・素材（CMF）デザイナー職が家具の経験を明記して受け入れ",
+    "cont": "M",
+    "work": "onsite",
+    "place": "マリーナ（車で約15分）・サンタクルーズ（約45〜60分）・サンカルロス（約1.5〜2時間）",
+    "jp": "",
+    "what": "電動の垂直離着陸機（エアタクシー）を開発・製造。2026年Q3は売上5,510万ドル、純損失2.118億ドル、現金と投資は22億ドル。FAA型式認証の第4段階はJoby側83%・FAA側78%まで完了（2026-10-30時点）。2026-12-14にドバイで空港〜マリーナ間の初飛行を行った（旅客サービス開始前の準備）。2027年に生産を月4機へ倍増する計画（トヨタは提携先・出資者）。",
+    "jobs": [
+      {
+        "t": "Senior CMF Designer",
+        "loc": "勤務地未記載",
+        "type": "",
+        "pay": "",
+        "date": "2026年番号の求人・掲載日と掲載状況は未確認",
+        "url": "https://careers-jobyaviation.icims.com/jobs/5107/senior-cmf-designer/job"
+      },
+      {
+        "t": "Aircraft Technical Project Manager",
+        "loc": "Marina, CA",
+        "type": "出社",
+        "pay": "$149.9K–206.1K",
+        "date": "2026-11-27掲載",
+        "url": "https://builtin.com/job/aircraft-technical-project-manager/12581499"
+      },
+      {
+        "t": "Global Supply Management, Lead, Direct Materials",
+        "loc": "San Carlos, CA",
+        "type": "出社",
+        "pay": "$140.5K–231.2K",
+        "date": "2026-12-04掲載",
+        "url": "https://builtin.com/job/global-supply-management-lead-direct-materials/12877590"
+      },
+      {
+        "t": "NPI Program Manager, Aircraft",
+        "loc": "Marina, CA",
+        "type": "",
+        "pay": "$149.5K–185K",
+        "date": "求人集約サイトの情報・掲載状況未確認",
+        "url": "https://www.monster.com/job-openings/npi-program-manager-aircraft-marina-ca--ec5e517b-d87b-4b34-8b08-955847f36c5c"
+      },
+      {
+        "t": "Senior Industrial Designer",
+        "loc": "Santa Cruz, CA",
+        "type": "",
+        "pay": "",
+        "date": "2026年番号の求人・掲載状況未確認",
+        "url": "https://careers-jobyaviation.icims.com/jobs/5054/senior-industrial-designer/job"
+      }
+    ],
+    "policy": "公表された出社ルールは見つからない。Built Inに載る約75件（2026年11〜12月掲載）は、遠隔の試験・パイロット職の数件を除きすべて「出社」表示。技術・製造職の本文も出社を明記（例：Additive Manufacturing Leadは「Ability to work onsite in Marina, CA full-time」）。採用部門の求人に「週3日以上出社」とあったという検索要約もあるが、元の求人は見つからず未確認。自社の求人サイト（iCIMS）は直接読めない。",
+    "sites": "サンタクルーズ（本社）、マリーナ（製造。約43.5万平方フィート）、サンカルロス（調達・仕入先品質の求人）、コンコード（CA。飛行試験・先行開発の新拠点）、オハイオ州デイトン（プロペラブレード生産。2つ目の約70万平方フィートの施設を取得中）、ドバイ。旅客事業のBladeはニューヨーク圏。",
+    "after": "引越し後も続けるには、デイトン（OH）、コンコード（CA）、将来の商業運航都市への異動が必要。デイトンの現在の求人は生産・技術者職で、デザイン・PM職はまだ見えない。リモート職は試験・パイロットの数件だけで、デザイン・PMのリモート職は見つかっていない。",
+    "process": "Senior CMF Designerは「8+ years of professional CMF or design experience in Automotive, Aerospace, or Furniture design」と家具を明記（検索要約。勤務地・掲載状況は未確認）。Aircraft Technical Project Managerは工学士「or equivalent experience and training」で可、出張30%以上。GSM Lead（直接材の調達リーダー）は学位「望ましい」で実務経験でも可だが、世界の仕入先管理12年以上と水準が高い。Senior IDは交通機器の作品集が前提で、仕入先品質・量産化エンジニア職は工学系の学位が必須。ITAR（輸出規制）は永住権者なら「米国人」扱いで、通常は支障ない（推測）。",
+    "risk": "赤字が続き、認証の進み具合で採用ペースが変わる（2026年の人員削減は見つからず、報じられた削減は別会社のSupernal）。サンカルロスはモントレーから片道約1.5〜2時間で、毎日出社なら通勤の上限を超える。次の判断材料は2027年2月頃のQ4決算。",
+    "pitch": "Senior CMF Designerには「家具・食器・建築製品の量産で8年以上、木・陶磁器・ガラス・金属などのCMF（色・素材・仕上げ）を日中の工場で量産まで落とし込んできた」を前面に。Aircraft Technical Project ManagerやGSM Leadには、中国の工場で試作→量産の流れを作った経験と仕入先管理を。マリーナ・サンタクルーズなら毎日出社もできる。",
+    "sources": [
+      "https://careers-jobyaviation.icims.com/jobs/5107/senior-cmf-designer/job",
+      "https://builtin.com/company/joby-aviation/jobs",
+      "https://www.jobyaviation.com/news/joby-brings-dubais-air-taxi-network-to-life-with-first-flights-between-dubai-international-airport-and-marina-vertiports",
+      "https://www.jobyaviation.com/news/joby-reports-third-quarter-2026-financial-results",
+      "https://www.jobyaviation.com/news/joby-to-expand-manufacturing-footprint-with-acquisition-of-second-ohio-facility"
+    ]
+  },
+  {
+    "id": "oura",
+    "name": "Oura",
+    "lane": "bay",
+    "one": "量産立ち上げ・調達・仕上げ品質の職が多数。SF週2〜3日。全米で在宅雇用する仕組みも",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サンフランシスコ（車で約2〜2.5時間）",
+    "jp": "",
+    "what": "指輪型の健康センサー「Oura Ring」のメーカー（本社フィンランド、米国の拠点はSF）。2025年10月に評価額約110億ドルで9億ドル超を調達。2026年9月29日、市場の不透明さを理由にIPOを延期した（届出は継続）。",
+    "jobs": [
+      {
+        "t": "Senior Manufacturing Designer, Mechanics",
+        "loc": "San Francisco, CA",
+        "type": "ハイブリッド",
+        "pay": "$174K–205K",
+        "date": "2026-10-07掲載",
+        "url": "https://job-boards.greenhouse.io/oura/jobs/4434504009"
+      },
+      {
+        "t": "Senior (Hardware) Operations Program Manager, NPI Supply Chain",
+        "loc": "San Francisco, CA",
+        "type": "ハイブリッド",
+        "pay": "$174K–205K",
+        "date": "2026-12-08掲載",
+        "url": "https://job-boards.greenhouse.io/oura/jobs/4539756009"
+      },
+      {
+        "t": "Senior CMF Quality Engineer",
+        "loc": "San Francisco, CA（ベイエリア在住が条件）",
+        "type": "ハイブリッド",
+        "pay": "$172.55K–203K",
+        "date": "2026-09-24掲載",
+        "url": "https://job-boards.greenhouse.io/oura/jobs/4420522009"
+      },
+      {
+        "t": "Procurement Operations Manager",
+        "loc": "Remote – United States",
+        "type": "リモート",
+        "pay": "$99K–146K（地域別）",
+        "date": "2026-11-23掲載",
+        "url": "https://job-boards.greenhouse.io/oura/jobs/4515547009"
+      }
+    ],
+    "policy": "ハード系の求人は「SFハイブリッド、週2〜3日出社」または「週3日」（Greenhouse、2026年）。一部は「SFベイエリア在住が条件」。全97件中約30件は「Remote – United States」（2026-12-21時点）。",
+    "sites": "SF（米国の中心拠点）。求人ではLA・サンディエゴにハイブリッド職、ボストン・ニューヨークにリモート職がある。米国拠点の公式一覧は未確認。",
+    "after": "地域別の給与帯と採用対象外の州（AK・DE・IA・MS・NE・SD・WV・WI）を決めており、米国内で在宅雇用する仕組みはある。ハード職のまま移れるかは交渉しだいで、調達などリモート職への社内移動も選択肢（推測）。",
+    "process": "Greenhouseで応募。「ベイエリア在住」条件がモントレーの住所で弾かれるかは不明（モントレーは一般的な9郡のベイエリアの外）。出張30〜40%の職が多い。",
+    "risk": "IPO延期でコスト管理が厳しくなる可能性があり、SF通勤は1出社日あたり往復4〜5時間。",
+    "pitch": "家具・食器のCMF（色・素材・仕上げ。釉薬・塗装・木部仕上げ）、アジアでのNPI（量産立ち上げ）、Fab Labでの治具づくり、中国語・日本語を前面に。Senior Manufacturing Designerは「中国語ができれば尚可」と明記しており特に合う。",
+    "sources": [
+      "https://job-boards.greenhouse.io/oura",
+      "https://job-boards.greenhouse.io/oura/jobs/4434504009",
+      "https://thenextweb.com/news/oura-ipo-postponed-market-uncertainty",
+      "https://techcrunch.com/2025/10/14/smart-ring-maker-oura-raises-900m-from-fidelity"
+    ]
+  },
+  {
+    "id": "hpe",
+    "name": "Hewlett Packard Enterprise（HPE）",
+    "lane": "bay",
+    "one": "量産立ち上げPMと部品調達職。サンノゼ・サニーベールで週平均2日出社。学位は「同等」で可",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サンノゼ・サニーベール（車で約75〜90分）",
+    "jp": "",
+    "what": "サーバー・ストレージ・ネットワーク・HPC（スーパーコンピューター）のハードウェア大手（Juniperを含む）。業績や人員削減の動向はノートで未調査。",
+    "jobs": [
+      {
+        "t": "Hardware NPI Program Manager",
+        "loc": "San Jose, CA",
+        "type": "ハイブリッド",
+        "pay": "$109.5K–220.5K",
+        "date": "2026-12-10掲載",
+        "url": "https://builtin.com/job/hardware-npi-program-manager/13081193"
+      },
+      {
+        "t": "Global Commodity Manager – Voltage Regulators",
+        "loc": "Sunnyvale, CA",
+        "type": "ハイブリッド",
+        "pay": "$109.5K–220.5K",
+        "date": "2026-12-04掲載",
+        "url": "https://builtin.com/job/global-commodity-manager-voltage-regulators/12823081"
+      },
+      {
+        "t": "Commodity Sr. Manager – Interconnect",
+        "loc": "Sunnyvale, CA",
+        "type": "",
+        "pay": "$124K–251K",
+        "date": "2026-12-04頃（一覧の表示のみ）",
+        "url": "https://builtin.com/job/commodity-sr-manager-interconnect-procurement-supply-chain/12881415"
+      },
+      {
+        "t": "Sr. Strategic Sourcing Manager",
+        "loc": "Sunnyvale, CA",
+        "type": "",
+        "pay": "$124K–251K",
+        "date": "約1か月前（一覧の表示のみ）",
+        "url": "https://builtin.com/job/sr-strategic-sourcing-manager/12356607"
+      }
+    ],
+    "policy": "サンノゼのNPI PMとサニーベールの調達職は本文に「Hybrid … on average 2 days per week from an HPE office」（2026年12月）。一方、Spring（TX）／HerediaのNPI PMは「Onsite」指定（2026-10-06掲載）で、職ごとに決まる。Built Inの「In-Office」表示は本文と食い違うので、本文を優先する。",
+    "sites": "求人に出た米国拠点：サンノゼ・サニーベール（CA）、スプリング（TX）、チペワフォールズ（WI）。全拠点の一覧ではない。",
+    "after": "設計・調達系の完全リモート職は見つかっていない。引越し後はテキサス（スプリング）などの拠点への社内異動が道になる（推測）。異動先の職は「Onsite」指定のこともある。",
+    "process": "NPI PM（量産立ち上げのプログラム管理）は「Business Management, Engineering, Computer Sciences, or equivalent」、調達職は「First-level university degree or equivalent experience」で、社会学の学士でも書類は通りうる。NPI PMは経験4〜6年、PMP（プロジェクト管理の資格）が望ましい。求人サイト（Workday）は直接読めず、Built In経由の情報。",
+    "risk": "扱うのはサーバー向けの電子部品（電圧レギュレーター・コネクターなど）で、家具・食器とは分野が遠い。週2日でもモントレーから往復約3〜3.5時間。",
+    "pitch": "NPI PMには「中国の家具スタートアップで試作→量産の手順をゼロから作り、日中の工場で量産立ち上げを回してきた」を中心に。調達職には中国語・日本語でのアジアの仕入先との交渉と品質対応を。分野の違いは「部品が違っても、仕入先の立ち上げと日程管理の進め方は同じ」と説明する。",
+    "sources": [
+      "https://builtin.com/job/hardware-npi-program-manager/13081193",
+      "https://builtin.com/job/global-commodity-manager-voltage-regulators/12823081",
+      "https://builtin.com/job/new-product-introduction-npi-program-manager/11534944",
+      "https://builtin.com/company/hewlett-packard-enterprise/jobs"
+    ]
+  },
+  {
+    "id": "google-devices",
+    "name": "Google（Platforms & Devices）",
+    "lane": "bay",
+    "one": "希望職そのものの「工業デザインのプログラムマネージャー」を募集。週3日出社",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "マウンテンビュー（車で約1.75時間）",
+    "jp": "",
+    "what": "Pixel・Pixel Watchなどを作るGoogleのデバイス部門。2025年1月に希望退職と数百人の削減、4月にも削減があった。2026年の人員データは見つからない。",
+    "jobs": [
+      {
+        "t": "Program Manager II, Industrial Design, Platforms and Devices",
+        "loc": "Mountain View, CA",
+        "type": "ハイブリッド",
+        "pay": "$132K–189K",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.monster.com/job-openings/program-manager-ii-industrial-design-platform-and-devices-mountain-view-ca--49f52523-1c29-4d80-97a3-bf998f3976c8"
+      },
+      {
+        "t": "Program Manager III, Industrial Design, Platforms and Devices",
+        "loc": "Mountain View, CA",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.monster.com/job-openings/program-manager-iii-industrial-design-platforms-and-devices-mountain-view-ca--222a89a8-156f-47cd-83f1-fbf69daf9b99"
+      },
+      {
+        "t": "CMF Designer, Devices and Services",
+        "loc": "勤務地未確認",
+        "type": "ハイブリッド",
+        "pay": "$129K–185K",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.tealhq.com/job/cmf-designer-devices-and-services_c17e465d-e0aa-4050-a7eb-e1832e97e861"
+      },
+      {
+        "t": "Program Manager III, NPI Operations, Devices and Services",
+        "loc": "勤務地未確認",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "掲載状況未確認",
+        "url": "https://google.com/about/careers/applications/jobs/results/73567910215197382-program-manager-iii-npi-operations-devices-and-services?page=177"
+      }
+    ],
+    "policy": "最低週3日出社（2025年10月のFortune報道で「少なくとも週3日」を維持）。2025年4月、デバイス部門はリモート社員に「週3日出社か退職か」を求めた（NBC News）。判断はチームごと。",
+    "sites": "デバイスのデザインはマウンテンビューに集中。Googleは米国内に多数の拠点を持つが、ハード部門の拠点はノートで未確認。",
+    "after": "ハードのデザイン職のまま引越し先でリモートを続けるのは難しい。社内異動の仕組みは大きいので、移転先にあるGoogle拠点への異動として考える。",
+    "process": "公式求人サイトは読めず、掲載状況と学位の書き方は未確認（求人集約サイト経由）。PM IIの必須条件は「プログラム管理2年」で、ID・CMF（色・素材・仕上げ）デザイナー、UX、研究者、エンジニアの調整が主な仕事。",
+    "risk": "デバイス部門は2025年に複数回の人員削減があり、出社日数を厳しくする流れも続く。",
+    "pitch": "デザイン→設計→工場の日程を回し、試作品とCMFサンプルを管理し、国や文化の違う仕入先チームを率いた「デザインPM」の実績として語る。",
+    "sources": [
+      "https://themuse.com/jobs/google/program-manager-ii-industrial-design-platforms-and-devices-175ba7",
+      "https://www.nbcnews.com/business/business-news/google-forcing-remote-workers-come-back-3-days-week-lose-jobs-rcna202664",
+      "https://fortune.com/2025/10/09/google-is-tightening-its-work-from-anywhere-policy-now-a-single-day-will-count-as-a-full-week/"
+    ]
+  },
+  {
+    "id": "muon-space",
+    "name": "Muon Space",
+    "lane": "bay",
+    "one": "サンノゼ週3日。リモート職や「承認された場所から勤務可」のPM職あり。給与高め",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サンノゼ（車で約1.5時間）",
+    "jp": "",
+    "what": "地球観測などの小型衛星を設計・製造。2026年8月にシリーズCで2.5億ドル（評価額15億ドル）を調達。2026年6月にサンノゼ工場を開き、2027年までに年最大500機を作る計画。",
+    "jobs": [
+      {
+        "t": "Senior Program Manager, Earth Observation",
+        "loc": "San Jose, CA",
+        "type": "ハイブリッド",
+        "pay": "$206K–232K",
+        "date": "2026-12-02掲載",
+        "url": "https://job-boards.greenhouse.io/muonspace/jobs/5315091007"
+      },
+      {
+        "t": "Staff Program Manager - RF Sensing",
+        "loc": "San Jose, CA（承認された場所からリモート可）",
+        "type": "ハイブリッド",
+        "pay": "$227K–250K",
+        "date": "2026-10-26掲載",
+        "url": "https://job-boards.greenhouse.io/muonspace/jobs/5274548007"
+      },
+      {
+        "t": "Senior Technical Program Manager - Commercial Payloads",
+        "loc": "Remote",
+        "type": "リモート",
+        "pay": "$206K–232K",
+        "date": "2026-12-11掲載",
+        "url": "https://job-boards.greenhouse.io/muonspace/jobs/5325132007"
+      }
+    ],
+    "policy": "多くの職は「サンノゼ事務所に週3日出社」（Greenhouse、2026年12月）。機械系の品質技術者など一部は週5日出社。ITAR（輸出規制）の「米国人」には永住権者も含まれるが、米国市民権が必須の案件もある。",
+    "sites": "サンノゼ（工場）、マウンテンビュー、デンバー、北バージニア。雇用できる州はAL・AZ・CA・CO・CT・DC・FL・GA・IL・IA・ID・MD・MA・MI・MN・MO・NJ・NY・NC・OH・OR・PA・TN・TX・VT・VA・WA。",
+    "after": "PM職なら既存のリモート枠、「承認された場所」条項、デンバー・北バージニア拠点で続けられる見込みがある。移転先が上の州に入っているかは要確認。現場の技術職は続けられない。",
+    "process": "Greenhouseで応募。PM職の多くは工学士を求めるが、Senior Program Manager（Earth Observation）は「または同等の経験」も可。宇宙分野の直接経験がないので、量産立ち上げ寄りのPM職から攻める。",
+    "risk": "市民権が必須のITAR案件（例：Technical Program Manager, Spacecraft Harnessing）には応募できず、職位が高めで宇宙分野の経験を問われやすい。",
+    "pitch": "「工場スタートアップで試作→量産の仕組みをゼロから作った。特注の衛星から年500機の量産ラインへ移るMuonの課題は、同じ問題のより難しい版」と位置づける。",
+    "sources": [
+      "https://job-boards.greenhouse.io/muonspace",
+      "https://job-boards.greenhouse.io/muonspace/jobs/5315091007",
+      "https://job-boards.greenhouse.io/muonspace/jobs/5267862007",
+      "https://job-boards.greenhouse.io/muonspace/jobs/5257621007",
+      "https://siliconangle.com/2026/08/20/muon-space-raises-250m-at-1-5b-valuation-to-scale-satellite-output/"
+    ]
+  },
+  {
+    "id": "meta-reality-labs",
+    "name": "Meta Reality Labs",
+    "lane": "bay",
+    "one": "AIグラス・ウェアラブルに投資を集中。週3日出社。シアトル圏への異動の余地",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サニーベール（約1.5時間）・バーリンゲーム（約2時間）",
+    "jp": "",
+    "what": "Metaのハードウェア部門（VR・AIグラス・ウェアラブル）。2026年1月に部門の約10%（1,000人超）を削減し、浮いた資金をウェアラブルに再投資すると発表した。",
+    "jobs": [
+      {
+        "t": "Industrial Designer",
+        "loc": "Burlingame, CA / Seattle, WA（掲載により異なる）",
+        "type": "ハイブリッド",
+        "pay": "$144K–204K",
+        "date": "2026-07・締切済みと報道",
+        "url": "https://jobs.accel.com/companies/facebook-2-07d2eb1b-d3ad-4084-93df-74a124ac9233/jobs/85331698-industrial-designer"
+      },
+      {
+        "t": "NPI Operations Program Manager",
+        "loc": "Sunnyvale, CA",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://jobs.accel.com/companies/facebook-2-07d2eb1b-d3ad-4084-93df-74a124ac9233/jobs/73530520-npi-operations-program-manager"
+      },
+      {
+        "t": "Technical Program Manager, Reality Labs Softgoods",
+        "loc": "勤務地未確認",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://career.abilityjobs.com/job/technical-program-manager-reality-labs-softgoods/80518986"
+      },
+      {
+        "t": "Product Design Prototyper, Human Interface",
+        "loc": "Burlingame, CA",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://ixdf.org/jobs/product-design-prototyper-human-interface-burlingame"
+      }
+    ],
+    "policy": "全社で2023年9月から最低週3日出社。Instagramだけは2026年2月から週5日。公式求人サイトは読めず、個別求人の出社日数は未確認。",
+    "sites": "バーリンゲーム、メンロパーク、サニーベール（ベイエリア）、レドモンド／シアトル（ワシントン州）。",
+    "after": "Reality Labsの大きな拠点があるレドモンド（シアトル圏）への異動が現実的（推測）。完全リモートは期待しにくい。",
+    "process": "公式求人サイト（metacareers.com）が読めず、掲載状況と学位条件は未確認。NPI Operations Program Managerは、運営PMやハードのNPI（量産立ち上げ）の経験10年以上を求める。",
+    "risk": "2026年1月の約10%削減など再編が続き、Instagramの週5日のように部署によって出社ルールが厳しくなる例もある。",
+    "pitch": "グラス・ウェアラブル向けに、ソフトグッズ・アクセサリー、CMF（色・素材・仕上げ）と素材サンプル、アジアの仕入先でのNPI、日本語（EssilorLuxotticaやアジアの供給網とのやり取り）を強調。肩書きが最も近いのはRL SoftgoodsのTPM（技術系PM）。",
+    "sources": [
+      "https://www.cnbc.com/2026/01/13/meta-lays-off-vr-employees-underscoring-zuckerbergs-pivot-to-ai.html",
+      "https://news.bloomberglaw.com/tech-and-telecom-law/meta-plans-to-cut-10-of-jobs-at-companys-reality-labs-division",
+      "https://www.entrepreneur.com/business-news/instagram-head-announces-a-strict-new-rto-policy/500332",
+      "https://design.facebook.com/teams/detail/industrial-design/"
+    ]
+  },
+  {
+    "id": "skydio",
+    "name": "Skydio",
+    "lane": "bay",
+    "one": "試作ラボ職がFab Labの経験に直結。サンマテオでハイブリッド。東京にも拠点",
+    "cont": "L",
+    "work": "hybrid",
+    "place": "サンマテオ（車で約2時間）",
+    "jp": "",
+    "what": "自律飛行ドローンのメーカー（企業・公共安全・防衛向け）。2026年4月にシリーズFで約1.1億ドル（評価額44億ドル）を調達したと報じられた（情報源は弱い）。",
+    "jobs": [
+      {
+        "t": "Prototype Lab Specialist",
+        "loc": "San Mateo, CA",
+        "type": "ハイブリッド",
+        "pay": "$128K–150K",
+        "date": "2026-12時点",
+        "url": "https://jobs.ashbyhq.com/skydio/0d48163f-306e-495d-abda-b67e4094fc5c"
+      },
+      {
+        "t": "Staff Global Supply Manager, Mechanicals",
+        "loc": "San Mateo, CA",
+        "type": "ハイブリッド",
+        "pay": "$161K–240K",
+        "date": "2026-12時点",
+        "url": "https://jobs.ashbyhq.com/skydio/2ffe6453-4a2f-4dfb-94f8-882f731a11ae"
+      },
+      {
+        "t": "Senior Supplier Quality Engineer – Camera",
+        "loc": "San Mateo, CA",
+        "type": "ハイブリッド",
+        "pay": "$145K–219K",
+        "date": "2026-12時点",
+        "url": "https://jobs.ashbyhq.com/skydio/a5fb3aca-e6b7-4169-8362-41e9b8269281"
+      },
+      {
+        "t": "Senior Hardware Operations Program Manager",
+        "loc": "Hayward, CA",
+        "type": "出社",
+        "pay": "$170K–230K",
+        "date": "2026-12時点",
+        "url": "https://jobs.ashbyhq.com/skydio/3d8ff033-c100-44b4-9ca4-d373d08d7f9a"
+      }
+    ],
+    "policy": "求人は「Hybrid（サンマテオ）」「OnSite（ヘイワード／サンマテオ）」「Remote（主に営業・現場職）」に分かれる。Hybridの出社日数は求人に書かれていない（Ashby、2026年12月時点）。",
+    "sites": "サンマテオ（本社）、ヘイワード（工場）。東京でソリューション系のハイブリッド職を募集している。",
+    "after": "製品開発はベイエリアに集中し、リモートは営業・現場職が中心。引越し後に続けるのは難しく、例外として交渉するしかない。",
+    "process": "Ashbyで応募。Prototype Lab Specialistは要件の抜粋に学位がない。SQE（仕入先品質）は「学士または同等の実務経験」、Product Design Engineerは機械工学士が条件。ドローン操縦資格（FAA Part 107）を入社60日以内に取ることを強く推奨。",
+    "risk": "防衛向けの比重があり職によっては「米国人」要件がありうる（永住権者は該当）うえ、ハイブリッドの日数が不明なため往復約4時間の通勤が増える恐れ。",
+    "pitch": "Prototype Lab Specialistには、Fab Labでの治具・試験装置・ケースづくりと、3Dプリンター・CNC・木工/金工の実務を。Global Supply Managerにはアジアでの仕入先開拓と中国語を。日本向けの事業があるので日本語が役立つ可能性もある（推測）。",
+    "sources": [
+      "https://jobs.ashbyhq.com/skydio",
+      "https://jobs.ashbyhq.com/skydio/0d48163f-306e-495d-abda-b67e4094fc5c",
+      "https://jobs.ashbyhq.com/skydio/2ffe6453-4a2f-4dfb-94f8-882f731a11ae",
+      "https://zeno.fm/podcast/sourcery/episodes/skydio-raises-110m-series-f-at-4-4b-valuation-ceo-adam-bry/"
+    ]
+  },
+  {
+    "id": "williams-sonoma",
+    "name": "Williams-Sonoma, Inc.",
+    "lane": "bay",
+    "one": "家具の開発・調達で経験が最も合う。業績も好調。ただしSF週4日出社が壁",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サンフランシスコ（車で約2〜2.5時間）",
+    "jp": "",
+    "what": "Pottery Barn・West Elm・Rejuvenationなどを持つ家具・家庭用品の小売大手（SF本社）。2026年度Q3（11月1日締め）は売上約19.9億ドル（前年比+5.8%）、営業利益率18.9%と好調。",
+    "jobs": [
+      {
+        "t": "Designer, Furniture/Soft Goods (fabric and leather) – Pottery Barn",
+        "loc": "San Francisco, CA",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.mediabistro.com/jobs/1773287104-designer-furniture-soft-goods-fabric-and-leather-pottery-barn"
+      },
+      {
+        "t": "Manager, Sourcing – Pottery Barn Teen Furniture",
+        "loc": "勤務地未確認",
+        "type": "",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://jobs.recruiter.com/jobs/11119147447-manager-sourcing-pottery-barn-teen-furniture"
+      },
+      {
+        "t": "Furniture Engineer, Pottery Barn",
+        "loc": "勤務地未確認",
+        "type": "",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://jobs.solidprofessor.com/job/238504/furniture-engineer-pottery-barn/"
+      },
+      {
+        "t": "Associate Sourcing Manager, West Elm",
+        "loc": "Brooklyn, NY",
+        "type": "",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.veteranjobs.net/career/14715588/Associate-Sourcing-Manager-West-Elm-New-York-Brooklyn"
+      }
+    ],
+    "policy": "SFのデザイン・商品開発職は「月〜木はSFで出社、金曜は在宅」（2025年の求人。求人集約サイト経由）。照明デザイナーなど完全出社の職もある。公式求人サイトは読めず未確認。",
+    "sites": "SF本社、ポートランド（Rejuvenation、家具の商品開発チーム）、ブルックリン（West Elmの調達）。",
+    "after": "ポートランドの家具開発チームやブルックリンの調達への異動が候補（ただしRejuvenationのVP職は週4日出社）。完全リモートはB2Bの初級デザイナー職（$60–69K）1件しか確認できていない。",
+    "process": "公式求人サイトと調達職の応募システムは読めず、現役の求人と給与は未確認。家具の調達職では中国語と工場現場の経験が評価されやすい（推測）。",
+    "risk": "週4日出社は条件（週2〜3日）を超え、SF往復4〜5時間を週4日は現実的でないため、週3日への交渉が前提になる。",
+    "pitch": "市場に出した家具ライン、中国・日本の工場でのサンプル開発、張り地などのソフトグッズ、原価計算の経験を前面に出し、WSIの開発・調達の流れにすぐ乗れる人材として売り込む。",
+    "sources": [
+      "https://www.morningstar.com/news/business-wire/20261119434480/williams-sonoma-inc-announces-strong-third-quarter-2026-results",
+      "https://simplify.jobs/p/2d597156-eb28-4b23-8052-44965c2ff029/Technical-Designer",
+      "https://simplify.jobs/p/53bb2685-e3b2-4e65-9158-a4d6c6e754ab/Director--Concept--Collaborations",
+      "https://remotejobs.org/remote-jobs/associate-designer-b2b-williams-sonoma"
+    ]
+  },
+  {
+    "id": "zoox",
+    "name": "Zoox",
+    "lane": "bay",
+    "one": "座席・内装のデザインと仕入先品質で職務が最も合う。ただし遠く、出社が中心",
+    "cont": "L",
+    "work": "mixed",
+    "place": "フォスターシティ（車で約2時間）",
+    "jp": "",
+    "what": "Amazon傘下の無人ロボタクシー企業（フォスターシティ本社）。2026年7月に有料サービスが認可され、SF・ラスベガスで拡大中。ヘイワード工場は22万平方フィートで、将来は年1万台超を作れる。",
+    "jobs": [
+      {
+        "t": "Senior Interior Designer, Robot Industrial Design",
+        "loc": "Foster City, CA",
+        "type": "出社",
+        "pay": "$172K–237K",
+        "date": "2026-12時点（掲載日は非表示）",
+        "url": "https://jobs.lever.co/zoox/a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb"
+      },
+      {
+        "t": "Senior Supplier Quality Engineer",
+        "loc": "勤務地未確認（求人の大半はFoster City）",
+        "type": "出社",
+        "pay": "$190K–228K",
+        "date": "2026-12時点（掲載日は非表示）",
+        "url": "https://jobs.lever.co/zoox/972635b6-713a-44cf-b82f-87a504bcdf3f"
+      },
+      {
+        "t": "Strategic Sourcing Manager, Mechanical Components",
+        "loc": "勤務地未確認（求人の大半はFoster City）",
+        "type": "ハイブリッド",
+        "pay": "$129K–171K",
+        "date": "2026-12時点（掲載日は非表示）",
+        "url": "https://jobs.lever.co/zoox/80d07c0a-731c-45df-bb69-4ee5e18ea1b0"
+      }
+    ],
+    "policy": "273件中165件が「Hybrid」、108件が「On-site」、リモートは0件（Lever、2026-12-21）。Hybridの出社日数は書かれていない。親会社Amazonの週5日出社（2025年1月から）がZooxに及ぶかは未確認。",
+    "sites": "フォスターシティ（本社。求人の大半）、ヘイワード（工場）、フリーモント。シアトル・ボストンにも少数。",
+    "after": "リモート職はなく、ベイエリア外の拠点はソフトや運用が中心。引越しでほぼ確実に退職になる。",
+    "process": "Senior Interior Designerは学位条件の記載がなく、「自動車または関連するID環境で8年以上」と量産実績、強い作品集を求める。Senior SQE（仕入先品質）は工学士が必須。調達職は学士（専攻不問）。",
+    "risk": "デザイン職は出社で、片道約2時間がほぼ毎日になり、継続性も最も低い部類。",
+    "pitch": "量産家具・座席のデザイン、中国・日本での発泡材・縫製・張り地の仕入先開発、仕上がり品質の基準づくりを、ロボタクシーの客室に生かせると伝える。",
+    "sources": [
+      "https://jobs.lever.co/zoox",
+      "https://jobs.lever.co/zoox/a6f42eba-b4cf-4fc3-8c3a-775b5e7173fb",
+      "https://jobs.lever.co/zoox/972635b6-713a-44cf-b82f-87a504bcdf3f",
+      "https://www.morningstar.com/news/dow-jones/202609016008/zoox-waymo-launch-in-more-cities-update",
+      "https://www.npr.org/2025/01/02/nx-s1-5237654/amazons-return-to-office-policy-takes-effect-thursday"
+    ]
+  },
+  {
+    "id": "fictiv",
+    "name": "Fictiv / MISUMI Americas",
+    "lane": "remote",
+    "one": "日本のミスミ傘下。全米リモート26件、日本調達チームもある。経歴に最も合う",
+    "cont": "H",
+    "work": "remote",
+    "place": "全米リモート（CAを含む33州・地域）",
+    "jp": "help",
+    "what": "CNC加工・射出成形・鋳造などの部品をオンラインで見積・手配するデジタル製造サービス。日本のミスミが3.5億ドルで買収し（2025年6月）、2026年5月に「MISUMI Americas」として始動。ミスミは米州とAI製造に10億ドルの投資を表明し、メキシコに製造・倉庫拠点を持つ。",
+    "jobs": [
+      {
+        "t": "Strategic Program Manager",
+        "loc": "Remote - USA",
+        "type": "リモート",
+        "pay": "$105K–150K",
+        "date": "2026-07-05掲載",
+        "url": "https://job-boards.greenhouse.io/fictiv/jobs/8614076002"
+      },
+      {
+        "t": "Customer Quality Engineer",
+        "loc": "Remote - USA",
+        "type": "リモート",
+        "pay": "$90K–130K",
+        "date": "2026-07-14掲載",
+        "url": "https://job-boards.greenhouse.io/fictiv/jobs/8631132002"
+      },
+      {
+        "t": "Senior Manufacturing Engineer (Remote)",
+        "loc": "Remote - USA",
+        "type": "リモート",
+        "pay": "$108K–129K",
+        "date": "2026-10-28掲載",
+        "url": "https://job-boards.greenhouse.io/fictiv/jobs/8922866002"
+      },
+      {
+        "t": "Senior Applications Engineer - CNC - West Coast",
+        "loc": "Remote - USA",
+        "type": "リモート",
+        "pay": "$175K–180K",
+        "date": "2026-11-17掲載",
+        "url": "https://job-boards.greenhouse.io/fictiv/jobs/8946572002"
+      },
+      {
+        "t": "Operations Sourcing Specialist",
+        "loc": "Schaumburg, IL（日本調達チーム）",
+        "type": "",
+        "pay": "$76.9K–84.9K",
+        "date": "2026-12-01掲載",
+        "url": "https://job-boards.greenhouse.io/fictiv/jobs/8967723002"
+      }
+    ],
+    "policy": "求人に「MISUMI Americasは米国のリモート人員を拡大中」と明記。応募できるのはAZ・CA・CO・DC・DE・FL・GA・HI・IA・IL・IN・KS・MA・MD・MI・MN・MO・NC・NV・NH・NJ・NY・OH・OR・SC・TX・TN・UT・VA・WA・WV・WI・WYの居住者（Greenhouse、2026-12-21）。リモート職には月額の在宅手当がある。オークランド勤務の職は出社。",
+    "sites": "オークランド（CA）、シャンバーグ（IL）、オハイオ（QCT部門）、スパークス（NV）、オースティン、ボストン、シカゴ。国外はインド、メキシコ（モンテレイ）、中国（広州）。",
+    "after": "リモート職なら引越し後もそのまま続く可能性が高い。ただしPA・ID・MTなどはリストにないので、移転先の州が入っているかを内定前に確認する。",
+    "process": "Greenhouseで応募。複数の職が機械・製造系の工学士を「望ましい／必須」とする一方、Operations Sourcing SpecialistとSenior Applications Engineerは「または同等の経験」で可。ビザ支援の要否を聞かれるが、永住権者なので問題ない。ITAR（輸出規制）の「米国人」確認がある職も（永住権者は該当）。",
+    "risk": "ミスミとの統合に伴う人員整理の有無は不明で、Customer Quality Engineerは出張最大50%、給与もベイエリアのハード職より低め（$90K–150K）。",
+    "pitch": "「中国の家具工場で試作→量産の流れを作り、日中の仕入先を管理してきた。日英中の3言語で、ミスミのアジア・メキシコ供給網の顧客プログラムと品質問題を担える」と。日本調達チーム（Japan Strategic Sourcing、日本語は「あれば尚可」）の職は社内への入口として使える。",
+    "sources": [
+      "https://job-boards.greenhouse.io/fictiv",
+      "https://job-boards.greenhouse.io/fictiv/jobs/8614076002",
+      "https://job-boards.greenhouse.io/fictiv/jobs/8967723002",
+      "https://www.fictiv.com/articles/misumi-americas-launch",
+      "https://3dprint.com/317510/fictiv-sold-to-japans-misumi-for-350-million/"
+    ]
+  },
+  {
+    "id": "samsara",
+    "name": "Samsara",
+    "lane": "remote",
+    "one": "全米リモートで調達・量産立ち上げPMを募集。アジアの委託製造先の管理が中心",
+    "cont": "H",
+    "work": "remote",
+    "place": "全米リモート（米国在住なら可）",
+    "jp": "",
+    "what": "車両用ゲートウェイ・カメラ・センサーとクラウドを組み合わせた産業IoT企業（SF本社）。ハードはアジアのJDM/ODM（設計込みの委託製造）パートナーで作る。財務状況はノートで未調査。",
+    "jobs": [
+      {
+        "t": "Senior Global Supply Manager – Mechanicals",
+        "loc": "Remote – US",
+        "type": "リモート",
+        "pay": "$111.6K–187.5K",
+        "date": "2026-11-25掲載",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8384192"
+      },
+      {
+        "t": "Manager, Operations Program Management",
+        "loc": "Remote – US",
+        "type": "リモート",
+        "pay": "$125.5K–211K",
+        "date": "2026-11-06掲載",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8358633"
+      },
+      {
+        "t": "Senior Supply Chain Program Manager",
+        "loc": "Remote – US",
+        "type": "リモート",
+        "pay": "$111.6K–168.8K",
+        "date": "2026-11-23掲載",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8393540"
+      },
+      {
+        "t": "Supply Chain Program Manager",
+        "loc": "Remote – US",
+        "type": "リモート",
+        "pay": "$97.3K–147.2K",
+        "date": "2026-11-11掲載",
+        "url": "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8327792"
+      }
+    ],
+    "policy": "308件中272件の勤務地が「Remote」（2026-12-21）。求人文は「米国在住者に開かれたリモート職」。給与は勤務地の地域ゾーンで決まる。設計エンジニア職はSF週3日（火〜木）のハイブリッド。",
+    "sites": "SF本社。社員は全米にリモートで在籍。",
+    "after": "調達・プログラム職は全米リモートなので、引越しの影響を受けにくい。給与は移転先の地域ゾーンで変わる可能性がある。",
+    "process": "Greenhouseで応募。Manager, Operations Program Managementは工学またはサプライチェーンの学士が必須。調達職はアジアのJDM/ODMパートナーの管理と海外出張が条件。",
+    "risk": "学位条件で弾かれる職があり、Ops PMのマネージャー職は最大20%の海外出張がある。",
+    "pitch": "中国の工場で開発プロセスを立ち上げ、日中の仕入先と量産を回してきた経験を、機構部品の仕入先管理と、北米・アジアのチームによる新製品のNPI（量産立ち上げ）に直結させる。",
+    "sources": [
+      "https://job-boards.greenhouse.io/embed/job_board?for=samsara",
+      "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8384192",
+      "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8358633",
+      "https://job-boards.greenhouse.io/embed/job_app?for=samsara&token=8327792"
+    ]
+  },
+  {
+    "id": "quince",
+    "name": "Quince",
+    "lane": "remote",
+    "one": "家具・照明・キッチンの調達責任者が全米リモート。家具・食器の経験が直結",
+    "cont": "H",
+    "work": "mixed",
+    "place": "全米リモート（一部の職）",
+    "jp": "",
+    "what": "工場直販型のD2C小売（衣料・家庭用品・家具・照明）。中国・ベトナム・インド・トルコに調達チームを持つ。家具・照明カテゴリーを拡大中（2026年12月に同分野のマーケ職も募集）。財務はノートで未調査。",
+    "jobs": [
+      {
+        "t": "Sr Manager, Global Procurement (Hard Home)",
+        "loc": "United States, Remote",
+        "type": "リモート",
+        "pay": "$164K–240K",
+        "date": "2026-09-23掲載",
+        "url": "https://job-boards.greenhouse.io/quince/jobs/5416498008"
+      },
+      {
+        "t": "Associate Color Developer – Home",
+        "loc": "United States（勤務形態の記載なし）",
+        "type": "",
+        "pay": "$81K–105K",
+        "date": "2026-12-14掲載",
+        "url": "https://job-boards.greenhouse.io/quince/jobs/5490674008"
+      }
+    ],
+    "policy": "Hard Home（家具・照明・キッチン）の調達職は「United States, Remote」。全145件中リモートは9件（Greenhouse、2026-12-21）。調達職の多くはアジア勤務。",
+    "sites": "ベイエリア（UX職はパロアルト、マーチャンダイジングはSF）。調達拠点は中国・ベトナム・インド・トルコ。",
+    "after": "リモートの調達職で入れば引越し後も続く。リモート枠は少ないので、入社時点でリモート職であることが大切。",
+    "process": "Greenhouseで応募。Hard Homeの調達職はクリーンシート原価計算（材料・工程から原価を積み上げる）、一次・二次サプライヤーへのRFP（見積依頼）、700bps（7ポイント）の原価低減を求める。",
+    "risk": "リモート枠が少なく競争が激しい可能性があり、Color Developerは初級職で給与も低め。",
+    "pitch": "家具・食器ラインの開発と中国工場での原価・仕入先管理の実績を数字で示し、「デザインがわかる調達責任者」として売り込む。Color Developerは布の色見本（ラボディップ）を扱うCMF（色・素材・仕上げ）寄りの職。",
+    "sources": [
+      "https://job-boards.greenhouse.io/quince",
+      "https://job-boards.greenhouse.io/quince/jobs/5416498008",
+      "https://job-boards.greenhouse.io/quince/jobs/5490674008",
+      "https://builtin.com/job/creative-strategy-director-kids-baby-or-furniture-lighting/13148964"
+    ]
+  },
+  {
+    "id": "xometry",
+    "name": "Xometry",
+    "lane": "remote",
+    "one": "製造マーケットプレイス大手。リモート可のPM・技術営業職。黒字化して成長中",
+    "cont": "H",
+    "work": "mixed",
+    "place": "一部全米リモート／LAなど複数都市でハイブリッド",
+    "jp": "",
+    "what": "CNC加工・板金などを全米の工場ネットワークに発注できる製造マーケットプレイス（本社メリーランド州）。2026年Q3の売上は約2.52億ドル（前年比+40%）で、純利益190万ドルの黒字、通期見通しを上方修正。人員削減は2025年に約5%、2026年に約4%との二次情報がある。",
+    "jobs": [
+      {
+        "t": "Principal Program Manager, Auto & Industrial",
+        "loc": "Los Angeles, CA ほか4都市（リモートも可）",
+        "type": "リモート",
+        "pay": "$100K–120K",
+        "date": "2026-10-28掲載",
+        "url": "https://job-boards.greenhouse.io/xometry/jobs/5278130007"
+      },
+      {
+        "t": "Senior Solutions Engineer, Metal Fabrication & Welding",
+        "loc": "LAを含む13都市（#LI-Remote）",
+        "type": "リモート",
+        "pay": "$101K–150K",
+        "date": "2026-11-30掲載",
+        "url": "https://job-boards.greenhouse.io/xometry/jobs/5311643007"
+      },
+      {
+        "t": "Staff Product Manager, Design for Manufacturability (DFM)",
+        "loc": "Bethesda / Waltham / Lexington / Denver",
+        "type": "ハイブリッド",
+        "pay": "$180K–207K",
+        "date": "2026-07-30掲載",
+        "url": "https://job-boards.greenhouse.io/xometry/jobs/5199533007"
+      },
+      {
+        "t": "DFM Project Engineer",
+        "loc": "Los Angeles, CA ほか4都市",
+        "type": "ハイブリッド",
+        "pay": "$65K–85K",
+        "date": "2026-05-19掲載",
+        "url": "https://job-boards.greenhouse.io/xometry/jobs/5141579007"
+      }
+    ],
+    "policy": "多くの職は複数都市に同時掲載のハイブリッド。Principal PMは「リモートまたはハイブリッド、出張約25%」、一部は#LI-Remoteタグ（リモート可の印）付き（Greenhouse、2026年）。#LI-Remote以外でどこまでリモート可かは未確認。",
+    "sites": "ノースベセスダ（MD、本社）、ウォルサム（MA）、レキシントン（KY）、デンバー、LA。ダラス、フィラデルフィア、ハンツビル、シカゴ、フェニックス、オースティンにも求人。ベイエリアの拠点はない。",
+    "after": "リモート扱いの職ならそのまま続く。ハイブリッド職も複数都市に掲載されるので、移転先がこれらの都市なら続けやすい。",
+    "process": "Greenhouseで応募。ITAR（輸出規制）対象の職は「米国人」が条件だが、永住権者は該当する。DFM（量産を考えた設計）系の職は給与が低め（$65K–85K）。",
+    "risk": "人員削減の二次情報があり、給与水準はベイエリアのハード職より低い。",
+    "pitch": "「日中の工場で部品を見積・手配・検査してきたDFMに強いデザイナー。製造ネットワーク上で複雑な顧客プログラムを回せる」と伝える。",
+    "sources": [
+      "https://job-boards.greenhouse.io/xometry",
+      "https://job-boards.greenhouse.io/xometry/jobs/5278130007",
+      "https://www.voxelmatters.com/xometry-posts-record-q3-revenue-of-252-million-and-raises-2026-outlook/",
+      "https://kalkine.ca/news/technology/what-made-xometry-nasdaqxmtrs-first-gaap-profit-possible-as-revenue-rose-40"
+    ]
+  },
+  {
+    "id": "kimball-electronics",
+    "name": "Kimball Electronics",
+    "lane": "remote",
+    "one": "受託製造（EMS）の顧客・事業管理職を全米リモートで募集。工学の学位はPM経験で代替可",
+    "cont": "H",
+    "work": "remote",
+    "place": "全米リモート（中西部・東海岸、またはAZ・NV・UT周辺が望ましい）",
+    "jp": "",
+    "what": "電子機器の受託製造（EMS：他社の製品を請け負って作る）会社。求人によると工場は米国・メキシコ・中国・タイ・ルーマニア・ポーランド。本社の所在地や業績はノートで未確認。",
+    "jobs": [
+      {
+        "t": "Global Customer Manager",
+        "loc": "Remote US（AZ・NV・UTが望ましい）",
+        "type": "リモート",
+        "pay": "$120K–170K",
+        "date": "2026-12-05掲載",
+        "url": "https://builtin.com/job/global-customer-manager/12895354"
+      },
+      {
+        "t": "Global Business Manager",
+        "loc": "Remote US（中西部・東海岸が望ましい）",
+        "type": "リモート",
+        "pay": "$110K–160K",
+        "date": "2026-12-05掲載",
+        "url": "https://builtin.com/job/global-business-manager/12895349"
+      },
+      {
+        "t": "Global Business Manager",
+        "loc": "Remote US（AZ・NV・UTが望ましい）",
+        "type": "リモート",
+        "pay": "$120K–170K",
+        "date": "2026-12-05掲載",
+        "url": "https://builtin.com/job/global-business-manager/12895350"
+      },
+      {
+        "t": "Global Account Manager",
+        "loc": "Remote US（中西部・東海岸が望ましい）",
+        "type": "リモート",
+        "pay": "$110K–160K",
+        "date": "2026-12-05掲載",
+        "url": "https://builtin.com/job/global-account-manager/12895353"
+      }
+    ],
+    "policy": "求人に「This is a remote-working position – you will work from your home office when not traveling」と明記。希望地域（中西部・東海岸、またはAZ・NV・UT周辺）は「ideally」で、絶対条件ではない。Built Inの会社ページでは最初の20件中11件がリモート表示。",
+    "sites": "Built Inでは出社職がインディアナ州（Jasper、インディアナポリス）。工場は米国・メキシコ・中国・タイ・ルーマニア・ポーランド。",
+    "after": "在宅勤務の職なので、引越し後もそのまま続く可能性が高い。移転先が希望地域なら、さらに有利。",
+    "process": "Built Inで応募。GBM（事業管理）は工学の学位を「very helpful, but not required」、GCM（顧客管理）は「An engineering degree, or relevant Electronics Manufacturing, Business Development or Program Management experience」とし、PM経験で学位を代替できる。仕事は見積・NPI（量産立ち上げ）・原価モデルを、アジアとメキシコの工場をまたいで率いること。",
+    "risk": "電子機器（基板実装など）の受託製造で、家具・食器とは分野が違う。顧客対応・見積・事業管理が中心でデザインの実務から離れ、出張も多い（GCMは世界出張）。12月5日掲載のため、1月には締め切られている可能性がある。",
+    "pitch": "「家具・食器のNPIを、発注側とアジアの工場の間で回してきた。見積→試作→量産立ち上げの流れは電子機器でも同じ」と、コンセプトから海外量産までの経験として語る。求人は中国工場とのやり取りの経験を歓迎しており（言語は不問）、中国語も役立つ。",
+    "sources": [
+      "https://builtin.com/job/global-customer-manager/12895354",
+      "https://builtin.com/job/global-business-manager/12895349",
+      "https://builtin.com/company/kimball-electronics/jobs"
+    ]
+  },
+  {
+    "id": "agilent",
+    "name": "Agilent Technologies",
+    "lane": "remote",
+    "one": "サンタクララ本社。調達バイヤー職は全米どこからでも可。米国13拠点以上で品質職も",
+    "cont": "H",
+    "work": "mixed",
+    "place": "サンタクララ（車で約75〜90分）または全米リモート",
+    "jp": "",
+    "what": "生命科学・化学分析の装置メーカー（サンタクララ本社）。装置のハードウェア供給網を持ち、調達・仕入先品質の職を出している。業績や人員の動向はノートで未調査。",
+    "jobs": [
+      {
+        "t": "Procurement Buyer – Genomics Materials",
+        "loc": "Santa Clara, CA（ハイブリッド）または米国内どこでもリモート",
+        "type": "リモート",
+        "pay": "$82.48K–154.65K",
+        "date": "2026-12-18掲載（少なくとも12/24まで受付）",
+        "url": "https://builtin.com/job/procurement-buyer-genomics-materials/13745666"
+      },
+      {
+        "t": "Supplier Quality Category/Pillar Lead – Specialized Technology",
+        "loc": "米国のAgilent拠点（13か所以上）のいずれかの近く",
+        "type": "出社",
+        "pay": "米国の給与表記に$119,200を含む（範囲は未取得）",
+        "date": "2026-12-20掲載",
+        "url": "https://builtin.com/job/supplier-quality-category-pillar-lead-specialized-technology/12250765"
+      }
+    ],
+    "policy": "バイヤー職は「based at Agilent's Santa Clara, CA site, or can be performed remotely from anywhere in the United States」。サンタクララ周辺に住む人はハイブリッド。品質リード職は「must reside within 45-60 minutes of an Agilent office location. This role is not a remote or hybrid opportunity」で、出張35%。",
+    "sites": "サンタクララ本社。品質リードの求人に載る拠点：フォルサム・ラホヤ・カーピンテリア（CA）、ボルダー・フレデリック・コロラドスプリングス（CO）、コーバリス（OR）、タンパ（FL）、ニューアーク・ウィルミントン（DE）、ウッドデール（IL）、レキシントン・チコピー（MA）。",
+    "after": "バイヤー職は全米リモート可なので、引越し後もそのまま続く可能性が高い。品質リード職も全米13以上の拠点のどれかの近くに住めばよく、移転先の候補が広い。",
+    "process": "求人サイト（Workday）は直接読めず、Built In経由の情報。バイヤー職の学位は「Supply Chain Management, Business Administration, Operations Management, or a related field, or equivalent combination of education and experience」で、社会学の学士でも経験との組み合わせで可。品質リードは工学・品質・製造の学士が「preferred」（必須ではない）。",
+    "risk": "職種は調達・品質で、デザインの実務からは離れる。バイヤー職は給与の下限が低め（$82K台）で、肩書きが下がる可能性がある。分析装置の業界経験はない。",
+    "pitch": "家具・食器の量産で、素材の調達・仕入先の評価・品質問題の解決を日中の工場で担ってきた経験を、「仕入先を管理できるバイヤー／品質リード」として示す。中国語・日本語でアジアの仕入先とやり取りできる点も加える。",
+    "sources": [
+      "https://builtin.com/job/procurement-buyer-genomics-materials/13745666",
+      "https://builtin.com/job/supplier-quality-category-pillar-lead-specialized-technology/12250765"
+    ]
+  },
+  {
+    "id": "jabil",
+    "name": "Jabil（Jabil Design & Advanced Services）",
+    "lane": "remote",
+    "one": "受託製造大手の設計サービス部門。全米リモートの事業管理職。学位条件に注意",
+    "cont": "H",
+    "work": "mixed",
+    "place": "全米リモート（米国内に多数の拠点）",
+    "jp": "",
+    "what": "電子機器などの受託製造（EMS）世界大手で、製品設計・開発、先端製造、グローバル運営を売る設計サービス部門JDASを持つ。米国に多数の拠点。財務や人員の動向はノートで未調査。",
+    "jobs": [
+      {
+        "t": "Technical Business Unit Manager – JDAS",
+        "loc": "Remote US",
+        "type": "リモート",
+        "pay": "$115.5K–207.9K",
+        "date": "2026-12-19掲載",
+        "url": "https://builtin.com/job/technical-business-unit-manager-jdas/13803421"
+      },
+      {
+        "t": "NPI Hardware Systems Engineering Manager",
+        "loc": "勤務地未確認（ハイブリッドまたはリモート）",
+        "type": "",
+        "pay": "",
+        "date": "掲載状況未確認",
+        "url": "https://builtin.com/job/npi-hardware-systems-engineering-manager/12869941"
+      }
+    ],
+    "policy": "TBUM（技術系の事業管理職）は米国リモートで出張最大30%（Built In、2026-12-19）。NPI（量産立ち上げ）職は「組織の必要に応じてハイブリッドまたはリモート」。",
+    "sites": "米国に多数の拠点（求人ではオースティン）。",
+    "after": "リモート職なら移転の影響を受けにくい。拠点が多いので、移転先の近くの拠点へ異動する道もある（推測）。",
+    "process": "TBUMは工学またはコンピュータサイエンスの学士が必須で、社会学の学士は書類で落ちる恐れが高い。Built Inのリモート表示は誤りが多いので、本文で勤務形態を確認する。",
+    "risk": "学位条件が最大の壁で、職務は顧客対応・事業管理寄りのためデザインの実務からは離れる。",
+    "pitch": "製品の設計・開発から量産まで、発注側と工場側の両方で見てきた経験を、JDASの「設計〜先端製造〜グローバル運営」サービスの顧客窓口として語る。",
+    "sources": [
+      "https://builtin.com/job/technical-business-unit-manager-jdas/13803421",
+      "https://builtin.com/job/npi-hardware-systems-engineering-manager/12869941"
+    ]
+  },
+  {
+    "id": "autodesk",
+    "name": "Autodesk",
+    "lane": "remote",
+    "one": "Fusionの開発元。リモート・柔軟勤務のPM職を出すが、現役の求人は未確認",
+    "cont": "H",
+    "work": "mixed",
+    "place": "全米リモート／柔軟勤務（職による）",
+    "jp": "",
+    "what": "Fusion・AutoCADなど設計・製造ソフトの大手（SF本社）。2026年1月に全世界で約7%（約1,000人、主に営業）を削減し、前年も約9%を削減。AIエージェント機能をFusionなどに広げている。",
+    "jobs": [
+      {
+        "t": "Senior Product Manager, Fusion Platform",
+        "loc": "Remote (US)",
+        "type": "リモート",
+        "pay": "$134K–216.7K",
+        "date": "2026-03-13に掲載終了・同種の職は定期的に出る",
+        "url": "https://builtin.com/job/fusion-platform-product-manager-remote-us/8319588"
+      },
+      {
+        "t": "Senior Product Manager, Simulation in Fusion",
+        "loc": "柔軟勤務／リモート",
+        "type": "リモート",
+        "pay": "",
+        "date": "2026-05-30の掲載・終了の可能性",
+        "url": "https://www.themuse.com/jobs/autodesk/senior-product-manager-product-design-simulation-in-fusion"
+      },
+      {
+        "t": "Product Manager, Consumer Products | Fusion (US, Canada, Remote)",
+        "loc": "US, Canada, Remote",
+        "type": "リモート",
+        "pay": "約$106K–183K",
+        "date": "古い求人・終了の可能性",
+        "url": "https://builtin.com/job/product-manager-consumer-products-fusion-us-canada-remote/4701958"
+      }
+    ],
+    "policy": "全社の出社ルールはノートで見つからない。過去の求人は「Remote (US)」や「ハイブリッドまたは柔軟勤務（ポートランド・デンバー・ボストン）」と書いていた。",
+    "sites": "SF本社。求人ではポートランド、デンバー、ボストン。",
+    "after": "リモート・柔軟勤務の職で入れば引越し後も続けやすい。",
+    "process": "求人サイト（Workday）は読めず、現役の求人は未確認。PM職は競争が激しいので、製品スペシャリスト、技術マーケティング、顧客成功、教育コンテンツ、AIの評価など「現場ユーザーの専門家」枠が合う。",
+    "risk": "2026年1月に約7%を削減（主に営業）しており、リモートのPM職は応募が集中しやすい。",
+    "pitch": "「毎日Fusion・Rhinoを使い、CNC・レーザー・3Dプリントで製品化し、デジタル工作を教えてきた。メイカーや中小製造業のユーザーを代弁できる」と伝える。",
+    "sources": [
+      "https://builtin.com/job/fusion-platform-product-manager-remote-us/8319588",
+      "https://www.sec.gov/Archives/edgar/data/769397/000076939726000006/ceoemlfinal.htm",
+      "https://news.bgov.com/esg/autodesk-to-cut-about-7-of-staff-amid-sales-reorganization-push",
+      "https://adsknews.autodesk.com/en/pressrelease/autodesk-advances-agentic-ai-in-its-three-industry-clouds/"
+    ]
+  },
+  {
+    "id": "omron-robotics",
+    "name": "Omron Robotics and Safety Technologies",
+    "lane": "nikkei",
+    "one": "ベイエリアにある数少ない日系のハード製品開発本部。ロボット・自律移動ロボット",
+    "cont": "M",
+    "work": "onsite",
+    "place": "プレザントン（車で約1時間45分）",
+    "jp": "",
+    "what": "オムロン（日本）のロボット事業の世界本部。プレザントンで自律移動ロボット（AMR）や多関節ロボットの電気・機構・ソフトを開発する。新型AMR「LD-150/LD-300」を2026年Q4に出荷開始し、2026年5月にComauと提携した。",
+    "jobs": [
+      {
+        "t": "Global Product Manager, Cobot Solutions",
+        "loc": "Pleasanton, CA（Built Inは「Remote」と表示）",
+        "type": "出社",
+        "pay": "$140K–180K",
+        "date": "2026-11-10に掲載終了",
+        "url": "https://builtin.com/job/global-product-manager-cobot-solutions/9390680"
+      },
+      {
+        "t": "Senior Roboticist",
+        "loc": "Pleasanton, CA",
+        "type": "出社",
+        "pay": "",
+        "date": "2026年初めの掲載・終了の可能性",
+        "url": "https://builtin.com/job/senior-roboticist/8880861"
+      }
+    ],
+    "policy": "Built In上のオムロン米国の求人は大半が「In-Office」（ダラス、ホフマンエステーツ、ミネアポリス、フィラデルフィア）。リモート表示の職もあったが、本文は「プレザントンの本部勤務」だった（2026年11月まで掲載）。公式の求人サイト（SmartRecruiters）は読めない。",
+    "sites": "プレザントン（ロボット世界本部）。Omron Automation Americasはホフマンエステーツ（IL）、ダラス、ミネアポリス、フィラデルフィア。",
+    "after": "米国内に複数の拠点があり、移転先がIL・TX・MN・PA周辺なら異動の可能性がある。リモートは例外的。",
+    "process": "Built Inの会社ページは「OMRON Healthcare」と誤って表示されている。2026年初めにはプレザントンでSenior RoboticistやProject Managerも募集していた。日本語の要件は求人に書かれていない（提携先Techmanは台湾企業）。",
+    "risk": "いま募集中の該当職は確認できておらず、出社中心なら片道1時間45分の通勤は重い。",
+    "pitch": "ロボット・AMRの量産立ち上げに、試作→DFM（量産を考えた設計）→工場生産の一貫した経験と、日本本社・アジアの仕入先とやり取りできる日英中の語学力を生かすと伝える。",
+    "sources": [
+      "https://robotics.omron.com/about-us/",
+      "https://www.automation.com/article/omron-robotics-demonstrate-next-generation-autonomous-mobile-robots-automate-2026",
+      "https://robotics.omron.com/news/omron-comau-partnership/",
+      "https://builtin.com/company/omron-healthcare/jobs"
+    ]
+  },
+  {
+    "id": "woven-by-toyota",
+    "name": "Woven by Toyota",
+    "lane": "nikkei",
+    "one": "トヨタ系のソフト・自動運転会社。米国求人の約4分の1が日本語を歓迎。パロアルト",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "パロアルト（車で約1.5〜2時間）",
+    "jp": "pref",
+    "what": "トヨタ傘下で、自動運転・運転支援、車載ソフト基盤「Arene」、実験都市「Woven City」を手がける。求人168件の大半は東京・裾野・名古屋で、米国はパロアルトとアナーバー（MI）で募集。",
+    "jobs": [
+      {
+        "t": "Sr Technical Program Manager – Product Safety and Compliance",
+        "loc": "Palo Alto, CA / Ann Arbor, MI",
+        "type": "ハイブリッド",
+        "pay": "$140K–230K（パロアルト）",
+        "date": "2026-12時点",
+        "url": "https://jobs.lever.co/woven-by-toyota/cf44141e-34ca-42dd-a32c-19e30b75fd0f"
+      },
+      {
+        "t": "Senior Manager, TPM, AD Data & Software Validation & Release",
+        "loc": "Ann Arbor, MI",
+        "type": "ハイブリッド",
+        "pay": "",
+        "date": "2026-12時点",
+        "url": "https://jobs.lever.co/woven-by-toyota"
+      }
+    ],
+    "policy": "米国の求人はすべて「Hybrid」表示で、日数は書かれていない（Lever、2026-12-21）。トヨタ北米本社の週4日出社（2025年9月から）がWovenに適用されるかは未確認。",
+    "sites": "パロアルト（CA）、アナーバー（MI）。本社は東京。",
+    "after": "パロアルトとアナーバーの両方で出る求人があり、アナーバー（デトロイト圏）への異動は現実的。それ以外の都市でリモートを続けるのは難しい。",
+    "process": "Leverで応募。TPM（技術系PM）職は「学士または同等の経験」。米国の求人26件中7件が日本語を歓迎（例：「ビジネスレベルの日本語」）で、必須の職は見当たらない。",
+    "risk": "米国の職はソフト・機械学習・安全の分野が中心で、モノのデザイン職はない（ロボット機構設計やUXデザイナーは東京のみ）。",
+    "pitch": "日本本社と米国チームをつなぐ日英バイリンガルのプログラム管理者として。製品安全・法規対応のTPMには、量産品の品質と仕入先管理の経験を「規格を守らせる力」として語る。",
+    "sources": [
+      "https://jobs.lever.co/woven-by-toyota",
+      "https://jobs.lever.co/woven-by-toyota/cf44141e-34ca-42dd-a32c-19e30b75fd0f",
+      "https://www.ttnews.com/articles/toyota-staff-back-in-office"
+    ]
+  },
+  {
+    "id": "kioxia",
+    "name": "KIOXIA America（旧Toshiba Memory America）",
+    "lane": "nikkei",
+    "one": "日本本社と米国をつなぐTPMをサンノゼで募集。日本本社との調整経験を「高く評価」と明記",
+    "cont": "M",
+    "work": "hybrid",
+    "place": "サンノゼ（車で約75〜90分）・フォルサム（CA）",
+    "jp": "help",
+    "what": "フラッシュメモリーとSSD（記憶装置）の大手KIOXIA（東京）の米国法人。米国の大手クラウド企業やOEM（他社ブランド製品のメーカー）向けに、SSDの製品管理・プログラム管理・顧客認定・営業を担う。",
+    "jobs": [
+      {
+        "t": "Staff Technical Program Manager, SSD PMO",
+        "loc": "San Jose, CA",
+        "type": "ハイブリッド",
+        "pay": "$144,330–240,550",
+        "date": "2026-11-26掲載",
+        "url": "https://builtin.com/job/staff-technical-program-manager-ssd-program-management-office-2308/12492643"
+      },
+      {
+        "t": "Principal Technical Program Manager",
+        "loc": "Folsom, CA",
+        "type": "ハイブリッド",
+        "pay": "$155,420–259,030",
+        "date": "2026-12-03掲載",
+        "url": "https://builtin.com/job/principal-technical-program-manager-2290/12764917"
+      },
+      {
+        "t": "Staff Product Manager",
+        "loc": "San Jose / Irvine, CA",
+        "type": "ハイブリッド",
+        "pay": "$144,330–240,550",
+        "date": "2026-11-20掲載",
+        "url": "https://builtin.com/job/staff-product-manager-2306/12377579"
+      }
+    ],
+    "policy": "サンノゼとフォルサムの求人はすべて「Hybrid」表示（Built In、2026年11〜12月）。出社日数は読んだ本文に書かれておらず未確認。",
+    "sites": "サンノゼ（本社機能：製品管理・TPM・営業・物流・標準化）、フォルサム（CA。SSD開発・認定）、アーバイン（CA。製品管理）、ラウンドロック（TX。テスト・サポート）。",
+    "after": "リモート職は見つかっていない。引越し後はアーバインやラウンドロック（TX）への社内異動が道になる（推測）。",
+    "process": "Staff TPM（技術系プログラム管理）は学士と「7+ years of experience in complex hardware/software product development, semiconductor, storage, memory, or an equivalent」が条件。Principal TPMはEE/CE/CSなど技術系の学位が必要で、社会学の学士では難しい。日本語そのものは必須とされていない。公式サイトは読めず、Built In経由の情報。",
+    "risk": "半導体・ストレージの経験が前提で、家具・食器の製品開発が「同等」と認められるかは不確か。専門用語や大手クラウド企業という顧客にも慣れる必要がある。",
+    "pitch": "求人の「cross-functional program leader between the U.S. organization and KIOXIA's global headquarters in Japan」に、「日本の工場と日本語で仕様と日程をまとめてきた」経験と英語力を、日米の橋渡しとして直結させる。複数の工場をまたぐ量産立ち上げの管理経験も添える。",
+    "sources": [
+      "https://builtin.com/job/staff-technical-program-manager-ssd-program-management-office-2308/12492643",
+      "https://builtin.com/job/principal-technical-program-manager-2290/12764917",
+      "https://builtin.com/company/kioxia-america/jobs"
+    ]
+  },
+  {
+    "id": "sony-interactive",
+    "name": "Sony Interactive Entertainment（PlayStation）",
+    "lane": "nikkei",
+    "one": "ソニーのPlayStation部門。サンマテオにハード設計チームがあり設計職を定期募集",
+    "cont": "M",
+    "work": "mixed",
+    "place": "サンマテオ（車で約2時間）",
+    "jp": "",
+    "what": "ソニーグループのゲーム事業。サンマテオ本社にハードの機構設計チームがあり、定期的に製品設計エンジニアを採用する。米国ではサンディエゴ、アリソビエホ、LA、オースティンにも拠点がある。",
+    "jobs": [
+      {
+        "t": "Senior Product Design Engineer",
+        "loc": "San Mateo, CA",
+        "type": "出社",
+        "pay": "$193K–290K",
+        "date": "2026-07-21掲載・締切済み（定期的に再募集）",
+        "url": "https://builtin.com/job/senior-product-design-engineer/9684811"
+      },
+      {
+        "t": "Staff Product Design Engineer",
+        "loc": "San Mateo, CA",
+        "type": "",
+        "pay": "$234.2K–351.2K",
+        "date": "締切済み・定期的に再募集",
+        "url": "https://jobera.com/job/sonyinteractiveentertainmentglobal-staff-product-design-engineer-58381130/"
+      },
+      {
+        "t": "Staff Technical Program Manager",
+        "loc": "San Mateo, CA",
+        "type": "ハイブリッド",
+        "pay": "$206.8K–310.2K",
+        "date": "2026-12時点（ソフト・サービス寄り）",
+        "url": "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237577004"
+      }
+    ],
+    "policy": "給与の説明に「ハイブリッド勤務方針」とあるが、日数は不明。製品設計エンジニア職はBuilt Inで「In-Office」表示。営業・分析など一部の職は「United States, Remote」（Greenhouse、2026-12-21）。",
+    "sites": "サンマテオ（本社）、サンディエゴ、アリソビエホ、ロサンゼルス、オースティン。",
+    "after": "カリフォルニア州内の複数拠点やオースティンへの異動はありうるが、ハード設計職は拠点に紐づく。完全リモートはデザイン以外の職だけ。",
+    "process": "Greenhouseで応募。製品設計エンジニアは機械工学士を求めるのが通例で、学位なしでは不利。デザインPMや試作の職が出たときのほうが合う。日本語の要件は求人に書かれていない。",
+    "risk": "ハード設計職は2026年12月時点ですべて締切済みで、いまの募集はソフト・サービス寄りのPM職。",
+    "pitch": "小型の量産消費財をコンセプトから工場まで持っていったデザインエンジニアとして売り込む。日本のソニー側とのやり取りに日本語が役立つ可能性もある（推測）。",
+    "sources": [
+      "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal",
+      "https://builtin.com/job/senior-product-design-engineer/9684811",
+      "https://job-boards.greenhouse.io/sonyinteractiveentertainmentglobal/jobs/6237577004",
+      "https://careers.playstation.com/sr-manager-product-design/job/5777560004"
+    ]
+  },
+  {
+    "id": "tokyo-electron",
+    "name": "Tokyo Electron US（TEL）",
+    "lane": "nikkei",
+    "one": "半導体製造装置の大手。米国に拠点が多く異動の道がある。一部の職で日本語を優遇",
+    "cont": "M",
+    "work": "onsite",
+    "place": "サンノゼ・サンタクララ（約1.5時間）・フリーモント",
+    "jp": "pref",
+    "what": "半導体製造装置の世界大手・東京エレクトロンの米国法人。2025年4月にオースティンへ新しい米国本社を開いた。米国での採用は営業・現場サービス・プロセス開発・製造・技術が中心。",
+    "jobs": [
+      {
+        "t": "Sr Sourcing Engineer (contractor)",
+        "loc": "Chaska, MN",
+        "type": "出社",
+        "pay": "$133K–188K",
+        "date": "2026-12-16頃掲載・契約職",
+        "url": "https://builtin.com/job/sr-sourcing-engineer-contractor-position/13659883"
+      },
+      {
+        "t": "Technologist/Engineer",
+        "loc": "Santa Clara, CA",
+        "type": "",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.tealhq.com/job/technologist-engineer_7ea1abb26b69d921e1337025f5485780680f3"
+      },
+      {
+        "t": "R&D Mechanical Design Engineer",
+        "loc": "Chaska, MN",
+        "type": "",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://diversityjobs.com/career/12008514/R-D-Mechanical-Design-Engineer-Minnesota-Chaska"
+      }
+    ],
+    "policy": "求人の大半は「In-Office」。サンノゼの一部の職は「週3日出社・2日在宅」（Built In、2026年6月の求人）。公式の求人サイト（Workday）は読めない。",
+    "sites": "ベイエリア（サンノゼ、サンタクララ、フリーモント）、オースティン（米国本社）、チャスカ（MN、製造・研究開発）、アルバニー（NY）、フェニックス・チャンドラー（AZ）、ボイシ（ID）、マナサス（VA）、リチャードソン（TX）、リーハイ（UT）、テイラー（MI）。",
+    "after": "米国内の拠点がとても多く、オースティン、チャスカ、アリゾナなどへの社内異動が現実的（制度は未確認）。リモートは期待しにくい。",
+    "process": "求人はBuilt In経由で確認。調達や試作部品の設計の職はチャスカなどに多く、ベイエリアは電気・AI系が中心。日本語の優遇はフェニックスの事務職などで確認（「日本語ができれば優遇」）。",
+    "risk": "出社が中心で、ベイエリアにはデザイン・調達寄りの職が少ない。目立つ調達職は契約職で、つなぎの仕事を避ける方針に合わない。",
+    "pitch": "日本本社と米国の仕入先をつなぐ調達・仕入先管理の人材として。原価低減、製品の移管、新製品の部品手配の経験と日本語を前面に出す。",
+    "sources": [
+      "https://builtin.com/jobs?search=Tokyo%20Electron",
+      "https://builtin.com/job/sr-sourcing-engineer-contractor-position/13659883",
+      "https://www.semi.org/en/news-resources/press/tel-new-hq-austin-tx",
+      "https://builtin.com/job/field-office-administrative-coordinator/13755615",
+      "https://builtin.com/job/senior-autonomy-ai-research-engineer/7540938"
+    ]
+  },
+  {
+    "id": "pokemon",
+    "name": "The Pokémon Company International",
+    "lane": "nikkei",
+    "one": "日英バイリンガルで試作・仕様を回す製品開発PMを募集中。2029年の移転先の候補",
+    "cont": "L",
+    "work": "hybrid",
+    "place": "ベルビュー（ワシントン州。モントレーから通勤不可）",
+    "jp": "req",
+    "what": "株式会社ポケモン（東京）の米国・国際部門で、カードゲーム、グッズ、ライセンス事業を担う。日本の消費財ブランドで、米国で製品開発の職を採用しているのを確認できた唯一の会社。",
+    "jobs": [
+      {
+        "t": "Bilingual Project Manager (Japanese/English)",
+        "loc": "Bellevue, WA",
+        "type": "ハイブリッド",
+        "pay": "$95.6K–172.3K",
+        "date": "2026-11-20掲載",
+        "url": "https://builtin.com/job/bilingual-project-manager-japanese-english/12357393"
+      },
+      {
+        "t": "Merchandise Development Specialist",
+        "loc": "Bellevue, WA",
+        "type": "ハイブリッド",
+        "pay": "$95K–172K",
+        "date": "2026-12-04掲載",
+        "url": "https://builtin.com/job/merchandise-development-specialist/12838203"
+      },
+      {
+        "t": "Original Merchandise Developer (Bilingual Japanese/English)",
+        "loc": "Bellevue, WA",
+        "type": "",
+        "pay": "",
+        "date": "締切済み・定期的に再募集",
+        "url": "https://job-boards.greenhouse.io/pokemoncareers/jobs/7828571003"
+      }
+    ],
+    "policy": "「ハイブリッド勤務」と書かれているが、日数は不明。一部の職には転居支援がある（2026年12月の求人）。",
+    "sites": "ベルビュー（本社）、レドモンド（ワシントン州）。",
+    "after": "モントレーからは通えないため、2029年の移転先をシアトル圏にする場合の最有力候補。リモート可否は書かれていない。",
+    "process": "Greenhouseで応募。バイリンガルPMは日英ともネイティブに近いこと、経験5〜8年（うちPM4年以上）、学士（専攻不問）が条件。新規採用の給与は$95.6K–127.3Kから始まるのが一般的。",
+    "risk": "本社1拠点でベイエリアから通えず、2027年1〜3月の内定という目標には合わない（いま応募するなら早めの転居が必要）。",
+    "pitch": "家具・食器ラインで試作・サンプル・仕様確認を日中の工場と回してきた経験を、グッズの試作・仕様管理に直結させる。「家庭・オフィス・アウトドア」分野の商品開発職にも合う。",
+    "sources": [
+      "https://job-boards.greenhouse.io/pokemoncareers",
+      "https://builtin.com/job/bilingual-project-manager-japanese-english/12357393",
+      "https://builtin.com/job/merchandise-development-specialist/12838203",
+      "https://job-boards.greenhouse.io/pokemoncareers/jobs/7828571003"
+    ]
+  },
+  {
+    "id": "caddi",
+    "name": "CADDi",
+    "lane": "nikkei",
+    "one": "図面・調達データのAI企業で日英バイリンガル職が多い。ただしシカゴ週5日出社",
+    "cont": "L",
+    "work": "onsite",
+    "place": "シカゴ（モントレーから通勤不可）",
+    "jp": "req",
+    "what": "製造業の図面と調達データをAIで扱うプラットフォーム（シカゴと東京の2本社）。シリーズDで1.14億ドル（評価額12億ドル、累計2.34億ドル）を調達し、北米事業を広げている。",
+    "jobs": [
+      {
+        "t": "Deployment Partner (Bilingual/Japanese)",
+        "loc": "Chicago, IL",
+        "type": "出社",
+        "pay": "$195K–225K（成果報酬込み）",
+        "date": "2026-12-15掲載（Workable版は10-19）",
+        "url": "https://builtin.com/job/deployment-partner-bilingual-japanese/13364239"
+      },
+      {
+        "t": "Go-to-Market Manager (Bilingual/Japanese)",
+        "loc": "Chicago, IL",
+        "type": "出社",
+        "pay": "$100K–170K＋賞与",
+        "date": "2026-07-14掲載",
+        "url": "https://apply.workable.com/caddi/jobs/view/67447B82FB.md"
+      },
+      {
+        "t": "Lead Deployment Partner (Bilingual/Japanese)",
+        "loc": "Chicago, IL",
+        "type": "出社",
+        "pay": "$195K–225K",
+        "date": "2026-12時点",
+        "url": "https://builtin.com/job/sr-customer-success-manager-solutions/11762471"
+      }
+    ],
+    "policy": "「シカゴ事務所に週5日出社」と明記し、出張は40〜60%（2026年12月の求人）。",
+    "sites": "シカゴ（米国本社）。東京にも本社。",
+    "after": "2029年の移転先がシカゴなら最上位の候補になる。それ以外の都市では続けられない。",
+    "process": "Workable／Built In経由で応募。学位は専攻不問で、経験年数で代えることもできる。Deployment PartnerはSQL・Pythonと、顧客対応の技術職8年以上を求める。Go-to-Market（市場開拓）Managerは日英ともビジネスレベルが必須。",
+    "risk": "週5日シカゴ勤務のためモントレーからは不可能で、職種も顧客導入・営業寄りでデザインではない。",
+    "pitch": "図面・仕入先データ・工場とのやり取りを日英で回してきた実務家として、日本の製造業の顧客への導入を担えると伝える。",
+    "sources": [
+      "https://builtin.com/job/deployment-partner-bilingual-japanese/13364239",
+      "https://apply.workable.com/caddi/jobs/view/42E66522B9.md",
+      "https://apply.workable.com/caddi/jobs/view/67447B82FB.md",
+      "https://ventureburn.com/caddi-raises-114-million-to-build-ai-factory-platform/"
+    ]
+  },
+  {
+    "id": "calty",
+    "name": "Calty Design Research（Toyota）",
+    "lane": "nikkei",
+    "one": "トヨタの米国デザイン拠点でCMF（色・素材・仕上げ）職。南カリフォルニアに移る場合",
+    "cont": "L",
+    "work": "onsite",
+    "place": "ニューポートビーチ（南カリフォルニア。通勤不可）",
+    "jp": "help",
+    "what": "トヨタの世界デザイン網の一つ。ニューポートビーチが先行デザイン、アナーバー（MI）が北米向け量産車のデザイン開発を担う。社員は約100人（資料により97〜120人）。",
+    "jobs": [
+      {
+        "t": "CMF Designer",
+        "loc": "Newport Beach, CA",
+        "type": "",
+        "pay": "",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://www.themuse.com/jobs/toyotanorthamerica/cmf-designer"
+      },
+      {
+        "t": "Digital Sculptor",
+        "loc": "Newport Beach, CA",
+        "type": "",
+        "pay": "$85K–130K",
+        "date": "求人集約サイトの情報・終了の可能性",
+        "url": "https://talents.vaia.com/?p=9808393"
+      }
+    ],
+    "policy": "求人に勤務形態の記載はない（検索要約）。スタジオの仕事は通常出社で、トヨタ北米本社の週4日出社（月〜木、2025年9月から）がCaltyにも及ぶかは未確認。",
+    "sites": "ニューポートビーチ（CA）、アナーバー（MI）。",
+    "after": "2029年に南カリフォルニア（またはアナーバー）へ移る場合の候補。両拠点の間の異動はありうる。",
+    "process": "自動車メーカーのデザインスタジオは、ArtCenterなどの出身者やインターン経由の採用が多い。Digital SculptorはCaltyの人事へメールで応募。上の求人は検索結果経由で見つかったもので、別の調査では2026年の求人が見つからず、掲載状況は未確認。",
+    "risk": "自動車スタイリングの作品集を求められやすく家具・建築出身は不利で、出社中心とみられる。日本語を求める求人は見つかっていない。",
+    "pitch": "家具・食器・照明で積んだ素材探しとサンプル管理の経験を、新しい色・素材・仕上げのトレンド研究に結びつける。トヨタの世界デザイン網とのやり取りに日本語が役立つ可能性がある。",
+    "sources": [
+      "https://www.themuse.com/jobs/toyotanorthamerica/cmf-designer",
+      "https://talents.vaia.com/?p=9808393",
+      "https://pressroom.toyota.com/calty-design-research-fact-sheet",
+      "https://pressroom.toyota.com/toyotas-calty-design-research-announces-executive-changes/",
+      "https://www.ttnews.com/articles/toyota-staff-back-in-office"
+    ]
+  }
+]
