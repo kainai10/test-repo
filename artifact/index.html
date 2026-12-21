@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ベイエリア〜モントレー就職リサーチ</title>
+<meta name="claude:search" content="ベイエリアからモントレーまでの就職先リサーチのページ。モントレーからの車の時間を横長の目盛りにして組織を並べ、地域・業界・適合度・勤務形態で絞り込める組織一覧、業界トレンド、給与の目安、1〜3ヶ月の行動計画をまとめている。アルミ色の地に黒い目盛りとオレンジの指針。求人リサーチ、企業リスト、キャリアガイド。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1c1d21);--ink:light-dark(#0f1012,#ecedef);--mute:light-dark(#555960,#a3a7ae);--line:light-dark(#c4c6cb,#33353b);--acc:#ff4f00;--acct:light-dark(#b23400,#ff8a52);--tick:light-dark(#0f1012,#d9dadd)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Geist","Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.hero{padding-top:clamp(20px,3vw,40px)}
+h1{font-size:clamp(28px,4vw,44px);line-height:1.12;font-weight:700;margin:4px 0 12px;letter-spacing:-.01em;max-width:22em}
+h2{font-size:clamp(26px,3.3vw,38px);line-height:1.15;font-weight:700;margin:0 0 10px}
+h3{font-size:18px;line-height:1.35;margin:0 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+a{color:inherit;text-decoration-color:var(--acc);text-underline-offset:3px}
+a:hover{color:var(--acct)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.mute{color:var(--mute)}
+.s{font-size:13px;line-height:1.55}
+.kicker{font-size:15px;color:var(--mute);margin:0}
+.lede{font-size:17px;max-width:66ch}
+.alert{border-left:4px solid var(--acc);background:var(--panel);padding:10px 14px;margin:16px 0 0;font-size:14px;max-width:80ch}
+.tracks{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px;margin:20px 0 0;padding:0;list-style:none}
+.tracks li{background:var(--panel);padding:12px 14px;border-radius:6px}
+.tracks b{display:block;font-size:15px}
+.tracks span{font-size:14px;color:var(--mute)}
+
+/* scale */
+.scale{margin-top:18px;background:var(--panel);border-radius:8px;padding:18px clamp(12px,2vw,24px) 14px}
+.scale h2{font-size:clamp(20px,2.4vw,26px)}
+.read{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,118px),1fr));gap:8px;margin:10px 0 14px}
+.read button{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:6px 10px;text-align:left;cursor:pointer;min-height:44px}
+.read button[aria-pressed=true]{border-color:var(--acc);box-shadow:inset 0 0 0 1px var(--acc)}
+.read b{font-size:clamp(22px,2.6vw,28px);line-height:1.1;font-weight:500;margin-right:6px}
+.read span{font-size:13px;color:var(--mute);display:block;line-height:1.35}
+.read em{font-style:normal;color:var(--acct);font-size:13px}
+#track{position:relative;height:220px;margin-top:4px}
+#track .dot{position:absolute;width:var(--d,8px);height:var(--d,8px);border-radius:50%;background:var(--ink)}
+#track .dot.A{background:var(--acc)}
+#track .dot.C{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
+#track .zone{position:absolute;top:0;bottom:0;border-left:1px dashed var(--line);background:none;border-top:0;border-right:0;border-bottom:0;padding:0;cursor:pointer;color:inherit;font:inherit}
+#track .zone:hover{background:color-mix(in srgb,var(--acc) 7%,transparent)}
+#track .ptr{position:absolute;top:-6px;bottom:0;width:2px;background:var(--acc)}
+#track .ptr span{position:absolute;top:0;left:6px;font-size:13px;color:var(--acct);white-space:nowrap;line-height:1.2}
+#track .ptr.flip span{left:auto;right:6px;text-align:right}
+#track .place{position:absolute;font-size:13px;white-space:nowrap;transform:translateX(-50%);color:var(--mute);line-height:1.2}
+#axis{position:relative;height:42px;border-top:2px solid var(--tick)}
+#axis .t{position:absolute;top:-2px;width:1px;height:10px;background:var(--tick)}
+#axis .tl{position:absolute;top:10px;font-size:13px;transform:translateX(-50%);white-space:nowrap}
+#axis .zl{position:absolute;top:26px;font-size:13px;color:var(--mute);white-space:nowrap;transform:translateX(-50%)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:4px;font-size:13px;color:var(--mute)}
+.legend i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px;vertical-align:0;background:var(--ink)}
+.legend i.A{background:var(--acc)}.legend i.C{background:transparent;box-shadow:inset 0 0 0 1.5px var(--mute)}
+
+/* nav */
+nav.scroll{display:flex;gap:4px;white-space:nowrap;padding:8px max(5vw,16px);background:var(--bg);border-block:1px solid var(--line)}
+nav.scroll a{flex:none;padding:10px 12px;text-decoration:none;font-size:15px;border-radius:6px}
+nav.scroll a:hover{background:var(--panel)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:5}}
+.scroll{overflow-x:auto}
+
+section.band:nth-of-type(even){background:var(--panel)}
+section.band:nth-of-type(even) .card,section.band:nth-of-type(even) .tracks li{background:var(--bg)}
+
+/* picks */
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:20px;margin-top:18px}
+.col h3{font-size:20px;border-bottom:2px solid var(--ink);padding-bottom:6px;margin-bottom:4px}
+.col h3 small{font-weight:400;font-size:14px;color:var(--mute);display:block}
+.pick{padding:12px 0;border-bottom:1px solid var(--line)}
+.pick b{font-size:16px}
+.pick .r{font-size:14px;margin:2px 0}
+.pick .g{font-size:13px;color:var(--mute)}
+.pay{color:var(--acct);font-weight:500}
+
+/* figures */
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:18px;margin:18px 0 26px}
+.fig b{display:block;font-size:clamp(30px,4vw,44px);font-weight:500;line-height:1.05;letter-spacing:-.01em}
+.fig.key b{color:var(--acct)}
+.fig span{font-size:14px;display:block;margin-top:4px}
+.fig a{font-size:13px;color:var(--mute)}
+
+/* trends */
+.tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+.card{background:var(--panel);border-radius:8px;padding:14px 16px}
+.tcard{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 12px}
+.mark{font-size:28px;line-height:1;text-align:center;padding-top:2px}
+.mark.m3{color:var(--acct)}.mark.m1,.mark.m0{color:var(--mute)}
+.tcard p{font-size:15px;margin:0 0 6px}
+.tcard .s a{margin-right:10px}
+
+/* directory */
+.filters{display:grid;gap:10px;margin:16px 0 12px}
+.zones{display:flex;flex-wrap:wrap;gap:6px}
+.zones label{position:relative}
+.zones input{position:absolute;opacity:0;inset:0;margin:0}
+.zones span{display:inline-flex;align-items:center;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:22px;font-size:15px;cursor:pointer;background:var(--bg)}
+.zones input:checked+span{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.zones input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.frow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:8px}
+.frow label{font-size:13px;color:var(--mute);display:grid;gap:2px}
+select,input[type=search]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:6px;min-height:44px;padding:6px 10px;width:100%}
+#count{font-size:15px;margin:6px 0 10px}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:12px}
+.org{background:var(--panel);border-radius:8px;padding:14px 16px;border:1px solid var(--line);display:flex;flex-direction:column;gap:6px}
+section.band:nth-of-type(even) .org{background:var(--bg)}
+.org header{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.org h3{font-size:17px;margin:0}
+.fit{flex:none;font-size:13px;font-weight:700;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--bg)}
+.fit.A{background:var(--acc);color:#000}
+.fit.C{background:transparent;color:var(--mute);box-shadow:inset 0 0 0 1.5px var(--mute)}
+.meta{font-size:13px;color:var(--mute)}
+.org p{margin:0;font-size:15px}
+.org .why{font-size:15px}
+.chips{display:flex;flex-wrap:wrap;gap:4px}
+.chips span{font-size:13px;border:1px solid var(--line);border-radius:4px;padding:1px 6px}
+.org dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 8px;font-size:14px}
+.org dt{color:var(--mute)}
+.org dd{margin:0}
+.org .links{font-size:13px;display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:auto;padding-top:4px}
+.flag{font-size:12px;border:1px solid var(--mute);color:var(--mute);border-radius:4px;padding:0 5px;margin-left:6px;white-space:nowrap}
+#load{font-size:14px;color:var(--mute)}
+
+/* plan */
+.steps{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:minmax(0,170px) minmax(0,1fr);gap:4px 20px;padding:14px 0;border-top:1px solid var(--line)}
+.steps li:last-child{border-bottom:1px solid var(--line)}
+.steps b{font-size:16px}
+.steps .when{font-weight:700}
+.steps .goal{font-size:14px;color:var(--acct);margin-top:4px}
+.steps ul{margin:0;padding-left:1.1em;font-size:15px}
+@media(max-width:600px){.steps li{grid-template-columns:1fr}}
+
+/* pay */
+.bars{display:grid;gap:6px;margin:12px 0 26px}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:4px 14px;align-items:center;font-size:14px}
+.bar .lab{line-height:1.35}
+.bar .lab a{font-size:13px;color:var(--mute)}
+.bar .tk{position:relative;height:22px;background:linear-gradient(90deg,var(--line) 1px,transparent 1px) 0 0/calc(100%/var(--div)) 100%;border-bottom:1px solid var(--line)}
+.bar .rg{position:absolute;top:5px;height:12px;left:calc(var(--a)/var(--max)*100%);width:max(4px,calc((var(--b) - var(--a))/var(--max)*100%));background:var(--ink);border-radius:2px}
+.bar.me .rg{background:var(--acc)}
+.bar .v{position:absolute;top:2px;font-size:13px;white-space:nowrap;left:calc(var(--b)/var(--max)*100% + 6px)}
+.bar .v.in{left:auto;right:calc(100% - var(--a)/var(--max)*100% + 6px)}
+.bar.me .lab{color:var(--acct);font-weight:500}
+.scalex{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr);gap:14px;font-size:13px;color:var(--mute)}
+.scalex div{display:flex;justify-content:space-between}
+.ref{position:absolute;top:-4px;bottom:-4px;width:2px;background:var(--acc);left:calc(var(--r)/var(--max)*100%)}
+@media(max-width:600px){.bar,.scalex{grid-template-columns:1fr}.scalex>span{display:none}}
+
+/* lists */
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:24px;margin-top:16px}
+.three h3{border-bottom:2px solid var(--ink);padding-bottom:6px}
+.three ul{list-style:none;margin:0;padding:0}
+.three li{padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.three li b{display:block}
+.three li span{font-size:14px;color:var(--mute)}
+.fix{counter-reset:f;list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.fix li{background:var(--panel);border-radius:8px;padding:14px 16px;font-size:15px}
+.fix b{display:block;font-size:16px;margin-bottom:4px}
+code{font-family:"Geist Mono",ui-monospace,monospace;font-size:14px;background:var(--bg);padding:1px 5px;border-radius:4px;overflow-wrap:anywhere}
+.copy{font:inherit;font-size:14px;min-height:44px;padding:0 14px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);cursor:pointer;margin-top:8px}
+.cav{max-width:80ch}
+.cav li{margin-bottom:8px;font-size:15px}
+#src{columns:2 340px;column-gap:28px;font-size:13px;line-height:1.5;padding-left:1.4em;margin-top:12px}
+#src li{break-inside:avoid;margin-bottom:4px;overflow-wrap:anywhere}
+footer{font-size:13px;color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+</head>
+<body>
+
+<header class="band hero">
+<div class="wrap">
+<p class="kicker">ベイエリア〜モントレー就職リサーチ · 2026年12月21日時点</p>
+<h1>「試作から量産までをつなぐ人」として、車で90分圏に絞って攻める</h1>
+<p class="lede">日中の工場で量産を立ち上げた経験、日本語と中国語、ビザ支援がいらない永住権。これは2026年に「工場を建て始めた」ベイエリアのハードウェア企業でいちばん足りない組み合わせだ。「インダストリアルデザイナー」として大手に正面から当たるより、NPI・デザインPM・サプライヤー開発・試作の職名で、地元と南ベイに応募を集中させる。</p>
+
+<div class="scale" aria-labelledby="sc-h">
+<h2 id="sc-h">モントレーからの車の時間で並べた <span id="total">—</span> 組織</h2>
+<p class="s mute" style="margin:0">点は1組織。オレンジは適合度A。地域を押すと下の一覧がその地域に絞られます。</p>
+<div class="read" id="read"></div>
+<div id="track" aria-hidden="true"></div>
+<div id="axis" aria-hidden="true"></div>
+<div class="legend"><span><i class="A"></i>A：強く合う・通える</span><span><i></i>B：合うが遠い／条件付き</span><span><i class="C"></i>C：様子見・難しい</span><span>右端の「リモート」は場所を問わない仕事</span></div>
+<p id="load"></p>
+</div>
+<ul class="tracks">
+<li><b>① 地元の柱</b><span>モントレーベイ水族館の展示職、UCSC・CSUMB のメイカースペース職、Joby、コミュニティカレッジの非常勤講師</span></li>
+<li><b>② 南ベイの本命</b><span>Specialized、Muon Space・Antora Energy の工場立ち上げ、Apple のモデルショップ、ミスミ傘下の Fictiv</span></li>
+<li><b>③ 数週間で始めるつなぎ収入</b><span>派遣のCAD・モデリング契約（時給70〜80ドル台）、AI学習データの専門家案件（時給70〜100ドル前後）</span></li>
+</ul>
+<p class="alert">求人の情報は検索結果の要約と第三者の求人サイトから集めたもので、<b>雇用主の採用ページで「現在募集中」と確認できたものは一つもありません</b>。「その組織がこの種の職を採っている証拠」として使い、応募前に公式ページで掲載日・勤務形態・給与を確かめてください。</p>
+</div>
+</header>
+
+<nav class="scroll" aria-label="セクション">
+<a href="#picks">優先する組織</a><a href="#trends">業界トレンド</a><a href="#dir">組織一覧</a><a href="#plan">1〜3ヶ月の動き方</a><a href="#pay">給与の目安</a><a href="#channels">求人の探し方・イベント</a><a href="#resume">応募前に直すこと</a><a href="#caveats">確度と出典</a>
+</nav>
+
+<main>
+<section class="band" id="picks">
+<div class="wrap">
+<h2>3本の線を同時に進める：まず当たる14組織</h2>
+<p>1〜3月は応募者が多いのに求人は増えない時期なので、1本に賭けない。2年間の滞在なら、最初は契約や非常勤でも米国での実績と推薦者を早く作るほうが2年目の選択肢が広がる。</p>
+<div class="cols">
+<div class="col">
+<h3>① 地元の柱<small>車で〜60分。ベイエリア中心部の求職者と競合しにくい</small></h3>
+<div class="pick"><b>Monterey Bay Aquarium</b> <span class="g">モントレー · 約10分</span><p class="r">展示開発・展示試作エンジニア・展示製作・展示PM</p><p class="g">Senior Exhibition Developer（2026年12月16日掲載）。Exhibit Prototyping Engineer <span class="pay">$75.4K–93K</span>、Senior Exhibit Fabricator <span class="pay">$32–39/時</span>。家具・照明・デジファブの経験がそのまま活きる最有力。</p></div>
+<div class="pick"><b>CSU Monterey Bay</b> <span class="g">シーサイド · 約15分</span><p class="r">メイカースペース、メカトロニクスの技術職員、非常勤講師</p><p class="g">Makerspace Coordinator は週20時間・月約 <span class="pay">$2,316</span>（学内限定の可能性あり）。単独では生活できないので他と組み合わせる前提。</p></div>
+<div class="pick"><b>Joby Aviation</b> <span class="g">マリーナ／サンタクルーズ · 15〜55分</span><p class="r">複合材の試作技術、組立の量産技術、サプライヤー・プログラム管理</p><p class="g">Composite Rapid Development Technician <span class="pay">$62K–96K</span>（2026年10月）。Senior Assembly Manufacturing Engineer <span class="pay">$102.6K–170.8K</span>。2027年に月産2機→4機へ。</p></div>
+<div class="pick"><b>Hartnell · Monterey Peninsula College · Cabrillo</b> <span class="g">サリナス／モントレー／アプトス</span><p class="r">CAD・製造技術・3Dプリントの非常勤講師（講師プールに登録）</p><p class="g">Hartnell の非常勤は <span class="pay">$70.55–83.86/時</span>（例）。職業教育系は「学士＋実務2年」で条件を満たせる分野が多い。</p></div>
+<div class="pick"><b>UC Santa Cruz</b> <span class="g">サンタクルーズ · 約55分</span><p class="r">メイカースペース運営、教育ラボの技術職</p><p class="g">Slugworks Assistant Lab Manager <span class="pay">$92.6K–108.1K</span>（2026年5月頃、締切済みの可能性）。「技術寄りのアート・デザインの学士」も応募可。</p></div>
+</div>
+<div class="col">
+<h3>② 南ベイの本命<small>給与と経歴が伸びる。週2〜3日のハイブリッドが理想</small></h3>
+<div class="pick"><b>Specialized</b> <span class="g">モーガンヒル · 約60分</span><p class="r">インダストリアルデザイン、プロダクトデザインエンジニア、調達</p><p class="g">Senior Industrial Designer – Gravel Bikes。研究開発をモーガンヒルに集約中で、2026年の WARN（大量解雇の届出）はなし。最も近い大手プロダクト本社。</p></div>
+<div class="pick"><b>Muon Space · Antora Energy</b> <span class="g">サンノゼ · 約80分</span><p class="r">工場立ち上げの NPI／生産PM、サプライヤー開発、筐体・治具</p><p class="g">Muon は2.5億ドル調達で衛星を年500機体制へ。Antora は5.5億ドル調達で2つ目の工場を計画。純粋なIDより量産側の職が入口。</p></div>
+<div class="pick"><b>Apple</b> <span class="g">クパチーノ · 約90分</span><p class="r">モデルメーカー、計算デザイナー（Grasshopper）、店舗の空間・什器デザイナー</p><p class="g">Model Maker <span class="pay">$107.8K–162.6K</span>。ID職は学位で絞られやすいので、モデルショップ・計算デザイン・派遣契約から入る。</p></div>
+<div class="pick"><b>Fictiv（ミスミ傘下）</b> <span class="g">サンフランシスコ · 約140分</span><p class="r">DFM・アプリケーションエンジニア、サプライヤー品質、日米の統合業務</p><p class="g">日本の親会社・アジアの工場網・DFM の3条件がそろう。距離があるので勤務形態がわかり次第すぐ動く。</p></div>
+</div>
+<div class="col">
+<h3>③ つなぎ収入<small>数週間で米国の収入・職歴・推薦者を作る</small></h3>
+<div class="pick"><b>派遣（Aquent など）の契約</b> <span class="g">ベイエリア · 一部リモート</span><p class="r">デジタルモデラー、プロダクトデザインエンジニア（W-2契約）</p><p class="g">Aquent のデジタルモデラー（フォスターシティ）<span class="pay">$72.48–80.54/時</span>。クパチーノの6ヶ月契約 <span class="pay">$100–112/時</span>。契約から正社員への道（contract-to-hire）も。</p></div>
+<div class="pick"><b>AI学習データの専門家案件</b> <span class="g">リモート</span><p class="r">CAD・建築・家具の「領域専門家」としてAIの出力を評価</p><p class="g">AfterQuery の CAD Designer – AI Trainer <span class="pay">$80–100/時</span>、OpenTrain AI <span class="pay">$88/時</span>、Mercor は公表レンジ <span class="pay">$45–200/時</span>。案件単位で突然終わることがあり、多くは個人事業主扱い（1099）。</p></div>
+<div class="pick"><b>Pasona N.A. など日英人材会社</b> <span class="g">サンノゼ</span><p class="r">日本語バイリンガルの派遣</p><p class="g">事務職の例で <span class="pay">$28–35/時</span>。デザイン職ではないが、日系企業の現地拠点との接点になる。</p></div>
+<div class="pick"><b>日本のスタートアップ研修の受託会社</b> <span class="g">パロアルト／バークレー</span><p class="r">短期のバイリンガル・プログラム運営</p><p class="g">JETRO の Global Bootcamp（バークレー、2月中旬）や J-StarX のシリコンバレー研修（2〜3月）を米国の委託先が運営。人手が要る可能性が高い（推測）。</p></div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="band" id="trends">
+<div class="wrap">
+<h2>業界トレンド：追い風は「量産立ち上げ」と「調達のやり直し」の現場</h2>
+<p>ソフトと管理部門が削られ、その分の人と資金がAIとハードウェアに移った。研究・試作を終えて工場を建てる段階の企業では、AI研究者よりも NPI（試作から量産への立ち上げ）、サプライヤーの品質管理、DFM（量産しやすい設計）を判断できる人が足りなくなる。</p>
+<div class="figs">
+<div class="fig"><b>164,725人</b><span>2026年のテック業界の解雇（402社、12月中旬まで）。66%にAIが関与</span><a href="https://www.designnews.com/business/happy-holidays-you-ve-been-let-go">Design News</a></div>
+<div class="fig key"><b>188億ドル</b><span>ロボット系スタートアップの調達（2026年6月22日時点）。2025年通年をすでに超えた</span><a href="https://robobrief.tech/blog/robotics-vc-funding-2026-record-surge/">RoboBrief</a></div>
+<div class="fig"><b>34%</b><span>気候テック投資のうちAIデータセンター向け電源・蓄電の割合（2026年上半期。前年は3%）</span><a href="https://www.currence.ai/reports/climate-tech-investment-trends-h1-2026">Currence</a></div>
+<div class="fig"><b>5.5%</b><span>モントレー郡の失業率（2026年10月）。3月は農業・観光の季節変動で10.0%。州全体は5.0%</span><a href="https://labormarketinfo.edd.ca.gov/file/lfmonth/sali$pds.pdf">EDD</a></div>
+<div class="fig"><b>0.65%</b><span>モントレー郡で建築・エンジニアリング職が雇用に占める割合（全米1.7%）。地元だけでは完結しにくい</span><a href="https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_salinas_20260709.htm">BLS</a></div>
+</div>
+<div class="tr">
+<div class="card tcard"><div class="mark m3">◎</div><div><h3>ロボット／フィジカルAI</h3><p>資金は過去最高。1X がヘイワードに工場を開き、初年度1万台、2027年に年10万台超を目指す。Tesla はフリーモントで Optimus の初期生産を開始。</p><p class="mute">→ NPI・供給網のPM、外装のソフトグッズ・CMF（色・素材・仕上げ）、試作。家に置く物なので家具の経験が効く（推測）。</p><p class="s"><a href="https://www.eweek.com/news/news-1x-california-factory-neo-humanoid-robot/">eWeek</a><a href="https://robobrief.tech/blog/robotics-vc-funding-2026-record-surge/">RoboBrief</a></p></div></div>
+<div class="card tcard"><div class="mark m3">◎</div><div><h3>宇宙・衛星</h3><p>Muon Space がサンノゼ工場で2027年までに年500機体制へ。Astranis も増産資金を確保。</p><p class="mute">→ 生産PM、サプライヤー管理、治具・試作。ITAR（武器輸出規制）の対象業務が多い。</p><p class="s"><a href="https://siliconangle.com/2026/08/20/muon-space-raises-250m-at-1-5b-valuation-to-scale-satellite-output/">SiliconANGLE</a></p></div></div>
+<div class="card tcard"><div class="mark m2">○</div><div><h3>気候・エネルギー</h3><p>データセンター向け電源・蓄熱に資金が集中（Antora は5.5億ドル）。住宅用太陽光・消費者EVの税額控除は終了、炭素除去の調達は61%減。</p><p class="mute">→ 工場立ち上げのPM、筐体設計。「AIの電力需要に乗っているか」で会社を選ぶ。</p><p class="s"><a href="https://pv-magazine-usa.com/2026/08/03/antora-raises-550-million-for-u-s-made-thermal-battery-storage">pv magazine</a><a href="https://pitchbook.com/news/reports/q3-2026-climate-tech-report-abundant-megadeals-for-datacenter-adjacent-climate-technologies">PitchBook</a></p></div></div>
+<div class="card tcard"><div class="mark m2">○</div><div><h3>eVTOL・ドローン・防衛</h3><p>Joby は2027年までに生産倍増。Archer は Wisk 買収直後に20%削減（2027年Q1まで）。Skydio は米国製造に35億ドル。防衛は記録的な調達。</p><p class="mute">→ 複合材・治具・調達。永住権者は ITAR 業務に就けるのが一般的。機密取扱資格（クリアランス）が要る職は不可。</p><p class="s"><a href="https://www.jobyaviation.com/news/joby-expands-manufacturing-capacity/">Joby</a><a href="https://www.seattletimes.com/business/boeing-aerospace/archer-cuts-20-of-staff-days-after-acquiring-boeing-subsidiaries/">Seattle Times</a></p></div></div>
+<div class="card tcard"><div class="mark m2">○</div><div><h3>AI CAD・生成3D</h3><p>Autodesk がエージェント型AIを拡大（一方で営業中心に約1,000人削減）。CADDi 1.14億ドル、Meshy 約4億ドル、Higharc 9,500万ドルを調達。Cylindo は参考画像からAIで家具3Dを作り始めた。</p><p class="mute">→ AIの出力が本当に作れるかを判断する「領域専門家」、技術コンテンツ。実在家具の3D化という起業案の方向は市場と一致。</p><p class="s"><a href="https://adsknews.autodesk.com/en/pressrelease/autodesk-advances-agentic-ai-in-its-three-industry-clouds/">Autodesk</a><a href="https://ventureburn.com/caddi-raises-114-million-to-build-ai-factory-platform/">Ventureburn</a></p></div></div>
+<div class="card tcard"><div class="mark m2">○</div><div><h3>デジタル製造・3Dプリント</h3><p>Xometry は売上40%増で初の黒字、Protolabs も好調。Desktop Metal は破産、Shaper Tools は Festool へ移管。ミスミが Fictiv を3.5億ドルで買収。</p><p class="mute">→ DFM、アジアの供給網、アプリケーション職。会社選びが鍵。</p><p class="s"><a href="https://www.voxelmatters.com/xometry-posts-record-q3-revenue-of-252-million-and-raises-2026-outlook/">VoxelMatters</a><a href="https://3dprint.com/317510/fictiv-sold-to-japans-misumi-for-350-million/">3DPrint.com</a></p></div></div>
+<div class="card tcard"><div class="mark m2">○</div><div><h3>博物館・展示</h3><p>The Tech Interactive が2027年6月公開の地震展示を準備中。地元にはモントレーベイ水族館。</p><p class="mute">→ 展示開発・試作・製作。地元の柱になる分野。</p><p class="s"><a href="https://www.thetech.org/careers">The Tech</a></p></div></div>
+<div class="card tcard"><div class="mark m2">○</div><div><h3>教育・メイカースペース</h3><p>州の職業教育予算は厚い（Golden State Pathways 5億ドル）。一方で CCA は閉校、ミドルベリー国際大学院はモントレーから撤退（2027年夏）。</p><p class="mute">→ 大学のメイカースペース職、非常勤講師。賃金は低〜中。</p><p class="s"><a href="https://news.vanderbilt.edu/2026/01/13/vanderbilt-university-to-establish-full-time-academic-campus-in-san-francisco">Vanderbilt</a><a href="https://www.bizjournals.com/sanjose/news/2025/11/18/middlebury-institute-monterey-layoffs-closure.html">SV Business Journal</a></p></div></div>
+<div class="card tcard"><div class="mark m1">△〜○</div><div><h3>家具・ホーム・照明</h3><p>布張り家具・キャビネットの関税が2027年1月1日に25%→30%／50%へ（日本・EUは合計15%上限）。Williams-Sonoma は増収、RH は赤字転落。</p><p class="mute">→ 調達先の変更とコストの再設計。日中の工場を知り、日本からの調達に上限がある点も売り込める（推測）。照明では Gantri。</p><p class="s"><a href="https://www.strtrade.com/trade-news-resources/str-trade-report/january/tariff-increase-delayed-on-furniture-kitchen-cabinets-vanities">STR</a><a href="https://www.morningstar.com/news/business-wire/20261210816024/rh-reports-third-quarter-fiscal-2026-results">RH 決算</a></p></div></div>
+<div class="card tcard"><div class="mark m1">△</div><div><h3>大手テックのハードウェア</h3><p>Apple はID部門を再建中。Meta は Reality Labs を約1割削減してメガネ型に集中。Amazon Lab126 は約250人削減。OpenAI のデバイス発表は2027年にずれ込み。</p><p class="mute">→ ID職は学位で絞られやすい。モデルショップ・計算デザイン・店舗什器・派遣経由が現実的。</p><p class="s"><a href="https://thenextweb.com/news/apple-design-team-crisis-ternus-ceo-rebuild">TNW</a><a href="https://www.cnbc.com/2026/01/13/meta-lays-off-vr-employees-underscoring-zuckerbergs-pivot-to-ai.html">CNBC</a></p></div></div>
+<div class="card tcard"><div class="mark m1">△</div><div><h3>EV・自動運転</h3><p>Lucid は2回、ChargePoint も2回の削減。Zoox は工場立ち上げで募集が多い（2026年11月時点141件）。</p><p class="mute">→ Zoox 以外は優先度低。Zoox も約2時間の距離が難点。</p><p class="s"><a href="https://techcrunch.com/2026/02/20/lucid-motors-slashes-12-of-its-workforce-as-it-seeks-profitability/">TechCrunch</a></p></div></div>
+<div class="card tcard"><div class="mark m1">△</div><div><h3>プレハブ・ADU（付属住宅）</h3><p>州の ADU 許可は2025年に約4.2万件で過去最高とされる（二次情報）が、Boxabl は事業継続に疑義、バレーホの旧 Factory_OS は閉鎖を警告。</p><p class="mute">→ 内定前に資金繰りを必ず確認。</p><p class="s"><a href="https://www.inman.com/2026/07/20/boxabl-nasdaq-publicly-traded-tiny-home-modular/">Inman</a><a href="https://www.vallejosun.com/vallejo-modular-home-manufacturer-to-close-laying-off-all-employees/">Vallejo Sun</a></p></div></div>
+<div class="card tcard"><div class="mark m0">×</div><div><h3>建築事務所</h3><p>設計請求指数（ABI、50未満は縮小）は2026年11月に46.7。西部も減少が続く。</p><p class="mute">→ 資格がないので、計算デザイン・モックアップ・照明などの専門職に限られる。</p><p class="s"><a href="https://aia.org/resource-center/abi-november-2026-architecture-firm-billings-decline-modestly-slower-pace">AIA</a></p></div></div>
+<div class="card tcard"><div class="mark m0">×</div><div><h3>デザインコンサル</h3><p>大手はデジタル・AI寄り。スケッチ〜レンダリングはAIツール（Vizcom など）に押される。Whipsaw は SF に週3日以上の出社が条件。</p><p class="mute">→ 契約・リモートのみ検討。</p><p class="s"><a href="https://www.whipsaw.com/open-position/industrial-designer">Whipsaw</a><a href="https://www.fastcompany.com/91326863/ideo-hires-a-new-ceo-michael-peng">Fast Company</a></p></div></div>
+</div>
+<p class="s mute" style="margin-top:12px">◎強い追い風 ○企業・時期を選べば有望 △可能性が限られる ×優先度が低い（評価はリサーチ上の判断）</p>
+</div>
+</section>
+
+<section class="band" id="dir">
+<div class="wrap">
+<h2>組織一覧：地域・業界・適合度で絞り込む</h2>
+<p>各カードの給与・求人は第三者サイトからの転記で、掲載が終わっているものもある。「未確認」は2025〜26年の情報源で活動を確かめられなかった組織。</p>
+<div class="filters">
+<div class="zones" role="radiogroup" aria-label="地域">
+<label><input type="radio" name="zone" id="z-all" value="all" checked><span>すべて</span></label>
+<label><input type="radio" name="zone" id="z-monterey" value="monterey"><span>地元（〜30分）</span></label>
+<label><input type="radio" name="zone" id="z-santacruz" value="santacruz"><span>サンタクルーズ・ギルロイ</span></label>
+<label><input type="radio" name="zone" id="z-southbay" value="southbay"><span>南ベイ</span></label>
+<label><input type="radio" name="zone" id="z-north" value="north"><span>ペニンシュラ・SF・イーストベイ</span></label>
+<label><input type="radio" name="zone" id="z-remote" value="remote"><span>リモート</span></label>
+</div>
+<div class="frow">
+<label>キーワード<input type="search" id="q" placeholder="例：展示、NPI、日本語"></label>
+<label>業界<select id="sec"><option value="">すべて</option></select></label>
+<label>適合度<select id="fit"><option value="">すべて</option><option value="A">A のみ</option><option value="AB">A と B</option></select></label>
+<label>勤務形態<select id="work"><option value="">すべて</option><option value="onsite">出社</option><option value="hybrid">ハイブリッド</option><option value="remote">リモート</option><option value="mixed">職種による</option></select></label>
+<label>並び順<select id="sort"><option value="fit">おすすめ順（適合度→近さ）</option><option value="drive">近い順</option><option value="name">名前順</option></select></label>
+</div>
+</div>
+<p id="count" aria-live="polite"></p>
+<div id="list"></div>
+</div>
+</section>
+
+<section class="band" id="plan">
+<div class="wrap">
+<h2>1〜3ヶ月の動き方：1月第1週に土台を作り、2月末に一度見直す</h2>
+<p>2027年2月2日から Wisk（マウンテンビュー）で約306人の解雇が始まる見込みで、試作・量産の経験者が同じ市場に流れ込む。待つほど不利になる。</p>
+<ol class="steps">
+<li><div class="when">12月下旬〜1月第1週</div><div><ul><li>米国式レジュメ・ポートフォリオ（事例2〜4件、10〜20ページのPDF）・LinkedIn を整える</li><li>派遣会社とAI専門家プラットフォームにそれぞれ3〜5社登録</li><li>水族館の Senior Exhibition Developer にすぐ応募</li><li>EdJoin、CSU・UC の採用サイト、Coroflot、対象企業の Greenhouse／Lever に求人アラート</li></ul><p class="goal">応募の土台がそろい、つなぎ収入の登録が済む</p></div></li>
+<li><div class="when">1月第2〜4週</div><div><ul><li>本命（Specialized、Muon、Antora、Apple、UCSC、Joby）には掲載から24〜72時間以内に応募</li><li>Hartnell・MPC・Cabrillo の講師プールに登録、私立校（Stevenson、Santa Catalina など）に打診</li><li>Japan Night 2027（1月11日）、JCCNC 新年会（例年1月中旬）、SF Hardware Meetup（毎月）に参加</li></ul><p class="goal">書類選考の通過、紹介者の確保</p></div></li>
+<li><div class="when">2月</div><div><ul><li>面接に集中。日本のスタートアップ研修（2〜3月）の受託会社に短期業務を打診</li><li>Santa Cruz Works New Tech 20周年（2月）に参加。Joby の第4四半期決算で採用ペースを確認</li><li>月末に3本の線の手応えを見直し、反応の薄い職種名や地域を修正</li></ul><p class="goal">契約業務の開始、最終面接</p></div></li>
+<li><div class="when">3月</div><div><ul><li>内定を比べる（基本給、出社日数、契約から正社員になる条件）</li><li>Archer の再編完了と募集再開を確認</li><li>LIFT Summit（3月30日〜4月2日、モントレー会議場）で航空・ドローン関係者に会う</li></ul><p class="goal">正社員の内定、または契約から正社員への道筋</p></div></li>
+<li><div class="when">4月以降（予備）</div><div><ul><li>米国の採用ピーク（4〜8月）に入る</li><li>Santa Cruz Launchpad（例年5月）、LA Career Forum（5月15〜16日）、SF Design Week（例年6月）</li></ul><p class="goal">3ヶ月で決まらなかった場合の第二波</p></div></li>
+</ol>
+</div>
+</section>
+
+<section class="band" id="pay">
+<div class="wrap">
+<h2>給与の目安：実際の求人に出ていた範囲</h2>
+<p>カリフォルニア州は求人票に給与範囲の記載を義務づけている。大手の「base」は基本給、「TC」は株やボーナスを含む総報酬なので、比べるときは基本給同士で。オレンジの帯は、米国での職歴がない分を割り引いた候補者自身の現実的な範囲（リサーチ上の推測）。</p>
+<h3 style="margin-top:20px">年収（千ドル）</h3>
+<div class="scalex"><span></span><div><span>0</span><span>80</span><span>160</span><span>240</span><span>320</span></div></div>
+<div class="bars" style="--max:320;--div:4">
+<div class="bar me"><div class="lab">スタートアップの NPI・デザインPM（推測）</div><div class="tk"><div class="rg" style="--a:130;--b:190"></div><span class="v" style="--b:190">130–190</span></div></div>
+<div class="bar me"><div class="lab">ベイエリアのデザインエンジニア職（推測）</div><div class="tk"><div class="rg" style="--a:120;--b:180"></div><span class="v" style="--b:180">120–180</span></div></div>
+<div class="bar me"><div class="lab">地元の教育・メイカースペース職（推測）</div><div class="tk"><div class="rg" style="--a:55;--b:110"></div><span class="v" style="--b:110">55–110</span></div></div>
+<div class="bar"><div class="lab">Apple Model Maker – Finisher <a href="https://justidjobs.com/jobs/fd0d2a97-b1f1-435b-b850-6dd13561c8ef">出典</a></div><div class="tk"><div class="rg" style="--a:133.5;--b:246.2"></div><span class="v" style="--b:246.2">133.5–246.2</span></div></div>
+<div class="bar"><div class="lab">Mytra Senior NPI Program Manager <a href="https://www.builtinsf.com/job/senior-npi-program-manager/10344845">出典</a></div><div class="tk"><div class="rg" style="--a:165;--b:180"></div><span class="v" style="--b:180">165–180</span></div></div>
+<div class="bar"><div class="lab">Joby Sr Assembly Manufacturing Engineer <a href="https://www.indeed.com/q-joby-aviation-composite-engineering-jobs.html">出典</a></div><div class="tk"><div class="rg" style="--a:102.6;--b:170.8"></div><span class="v" style="--b:170.8">102.6–170.8</span></div></div>
+<div class="bar"><div class="lab">Nueva School I-Lab Shop Manager <a href="https://www.tealhq.com/job/i-lab-shop-manager_7ea1a86ebc6d458e01b2c5ea601b99afde089">出典</a></div><div class="tk"><div class="rg" style="--a:80.8;--b:166"></div><span class="v" style="--b:166">80.8–166</span></div></div>
+<div class="bar"><div class="lab">Apple Model Maker <a href="https://www.indeed.com/viewjob?jk=31ea9045e3ddc4e0">出典</a></div><div class="tk"><div class="rg" style="--a:107.8;--b:162.6"></div><span class="v" style="--b:162.6">107.8–162.6</span></div></div>
+<div class="bar"><div class="lab">水族館 Director of Exhibition Design <a href="https://www.ziprecruiter.com/c/Monterey-Bay-Aquarium/Job/Director-of-Exhibition-Design/-in-Monterey,CA?jid=9aeed7ddfc48119b">出典</a></div><div class="tk"><div class="rg" style="--a:121.4;--b:180.6"></div><span class="v" style="--b:180.6">121.4–180.6</span></div></div>
+<div class="bar"><div class="lab">カーメル Senior Interior Designer <a href="https://businessofhome.com/jobs/senior-interior-designer-4b401347-c8a5-42c1-b114-54239dab24f7">出典</a></div><div class="tk"><div class="rg" style="--a:100;--b:150"></div><span class="v" style="--b:150">100–150</span></div></div>
+<div class="bar"><div class="lab">Whipsaw Industrial Designer（SF） <a href="https://www.whipsaw.com/open-position/industrial-designer">出典</a></div><div class="tk"><div class="rg" style="--a:90;--b:120"></div><span class="v" style="--b:120">90–120</span></div></div>
+<div class="bar"><div class="lab">UCSC Slugworks Asst Lab Manager <a href="https://www.higheredjobs.com/admin/details.cfm?JobCode=179445009">出典</a></div><div class="tk"><div class="rg" style="--a:92.6;--b:108.1"></div><span class="v" style="--b:108.1">92.6–108.1</span></div></div>
+<div class="bar"><div class="lab">Stanford PRL Lab Services Manager <a href="https://www.academicjobs.com/university-jobs/lab-services-manager-stanford-ca/547096">出典</a></div><div class="tk"><div class="rg" style="--a:92.6;--b:105.4"></div><span class="v" style="--b:105.4">92.6–105.4</span></div></div>
+<div class="bar"><div class="lab">Joby Composite Rapid Dev Technician <a href="https://jobs.hardwarefyi.com/jobs/joby-aviation-composite-rapid-development-technician">出典</a></div><div class="tk"><div class="rg" style="--a:62;--b:96"></div><span class="v" style="--b:96">62–96</span></div></div>
+<div class="bar"><div class="lab">水族館 Exhibit Prototyping Engineer <a href="https://www.tealhq.com/job/exhibit-prototyping-engineer_bf42ddae-00a0-4990-aa35-d72c7b5e8a48">出典</a></div><div class="tk"><div class="rg" style="--a:75.4;--b:93"></div><span class="v" style="--b:93">75.4–93</span></div></div>
+<div class="bar"><div class="lab">Lewis Builders Interior Designer <a href="https://eurostaffs.org/job/interior-designer-lewis-builders">出典</a></div><div class="tk"><div class="rg" style="--a:70;--b:90"></div><span class="v" style="--b:90">70–90</span></div></div>
+<div class="bar"><div class="lab">The Tech Interactive Program Dev Manager <a href="https://ats.rippling.com/the-tech/jobs/c988badb-b102-47d5-8928-fba66b4e96a3">出典</a></div><div class="tk"><div class="rg" style="--a:80;--b:87"></div><span class="v" style="--b:87">80–87</span></div></div>
+<div class="bar"><div class="lab">参考：サンノゼ都市圏の工業デザイナー平均（2023年） <a href="https://www.bls.gov/oes/2023/may/oes271021.htm">BLS</a></div><div class="tk"><div class="ref" style="--r:137.2"></div><span class="v" style="--b:137.2">137.2</span></div></div>
+</div>
+<h3>時給（ドル）</h3>
+<div class="scalex"><span></span><div><span>0</span><span>50</span><span>100</span><span>150</span><span>200</span></div></div>
+<div class="bars" style="--max:200;--div:4">
+<div class="bar me"><div class="lab">派遣契約の現実的な範囲（推測）</div><div class="tk"><div class="rg" style="--a:50;--b:80"></div><span class="v" style="--b:80">50–80</span></div></div>
+<div class="bar"><div class="lab">Mercor 専門家案件（公表レンジ） <a href="https://www.mercor.com/experts/">出典</a></div><div class="tk"><div class="rg" style="--a:45;--b:200"></div><span class="v in" style="--a:45">45–200</span></div></div>
+<div class="bar"><div class="lab">契約 Product Design Engineer（クパチーノ6ヶ月） <a href="https://www.dice.com/job-detail/0ae73b1a-766b-4130-a5a8-2c9b80908d62">出典</a></div><div class="tk"><div class="rg" style="--a:100;--b:112"></div><span class="v" style="--b:112">100–112</span></div></div>
+<div class="bar"><div class="lab">AfterQuery CAD Designer – AI Trainer <a href="https://www.indeed.com/q-cad-modeling-jobs.html">出典</a></div><div class="tk"><div class="rg" style="--a:80;--b:100"></div><span class="v" style="--b:100">80–100</span></div></div>
+<div class="bar"><div class="lab">Hartnell 非常勤講師（例） <a href="https://www.edjoin.org/Home/JobPosting/2249222">出典</a></div><div class="tk"><div class="rg" style="--a:70.55;--b:83.86"></div><span class="v" style="--b:83.86">70.6–83.9</span></div></div>
+<div class="bar"><div class="lab">Aquent Digital Modeler（フォスターシティ） <a href="https://aquent.com/find-work/209494">出典</a></div><div class="tk"><div class="rg" style="--a:72.48;--b:80.54"></div><span class="v" style="--b:80.54">72.5–80.5</span></div></div>
+<div class="bar"><div class="lab">UCSC BELS Teaching Lab Junior Engineer <a href="https://www.higheredjobs.com/admin/details.cfm?JobCode=179549533&amp;Title=BELS+Teaching+Lab+Junior+Engineer">出典</a></div><div class="tk"><div class="rg" style="--a:32.09;--b:44.1"></div><span class="v" style="--b:44.1">32.1–44.1</span></div></div>
+<div class="bar"><div class="lab">水族館 Senior Exhibit Fabricator <a href="https://www.tealhq.com/job/senior-exhibit-fabricator_982ee29d-ae6b-42c6-8750-2454f5747930">出典</a></div><div class="tk"><div class="rg" style="--a:32;--b:39"></div><span class="v" style="--b:39">32–39</span></div></div>
+<div class="bar"><div class="lab">Pasona 日英バイリンガル派遣（事務） <a href="https://jobs.recruiter.com/jobs/11934434815-administrative-assistant-japanese-bilingual-job-num">出典</a></div><div class="tk"><div class="rg" style="--a:28;--b:35"></div><span class="v" style="--b:35">28–35</span></div></div>
+</div>
+<p class="s mute">生活費の目安：モントレー市の平均家賃は月2,875ドル（2026年6月、<a href="https://www.trulia.com/average-rent-market-trends/monterey-ca/">Trulia</a>）。貯蓄を崩さずに暮らすには年7万ドル程度以上が目安（推測）。AI案件を週10〜20時間・時給70〜100ドルで確保できれば月3,000〜8,000ドル。</p>
+</div>
+</section>
+
+<section class="band" id="channels">
+<div class="wrap">
+<h2>求人の探し方とイベント：職種ごとに専用の窓口を使う</h2>
+<div class="three">
+<div><h3>求人サイト</h3><ul>
+<li><b><a href="https://www.coroflot.com/">Coroflot</a></b><span>インダストリアルデザインの中心。IDSA（米国ID協会）の求人板を兼ねる</span></li>
+<li><b><a href="https://www.edjoin.org/">EdJoin</a></b><span>公立校・コミュニティカレッジの教職と技術職</span></li>
+<li><b><a href="https://careers.nais.org/">NAIS Careers</a> · <a href="https://edtechrecruiting.com/">EdTech Recruiting</a></b><span>私立校の教員・メイカースペース職。私立校の翌年度採用は1〜4月が中心</span></li>
+<li><b><a href="https://www.higheredjobs.com/">HigherEdJobs</a> · CSU／UC の採用サイト</b><span>大学のラボ・技術職（UCSC、CSUMB、Stanford など）</span></li>
+<li><b>各社の Greenhouse／Lever／Ashby</b><span>スタートアップは自社ボードが最速。気になる会社は直接アラート</span></li>
+<li><b><a href="https://groups.google.com/g/bay-area-maker-educators">Bay Area Maker Educators</a> · <a href="https://groups.google.com/g/jetwitjobs">JETwit Jobs</a></b><span>メイカー教育者の Google グループ／日本関連の求人</span></li>
+</ul></div>
+<div><h3>派遣・案件</h3><ul>
+<li><b><a href="https://aquent.com/">Aquent</a></b><span>ID・デザインエンジニアの契約（時給50〜83ドル）。ベイエリアの大手案件あり</span></li>
+<li><b>Robert Half · Creative Circle など</b><span>クリエイティブ部門の責任者の77%が契約人材を増やす予定（<a href="https://www.roberthalf.com/us/en/insights/research/marketing-and-creative-salary-trends">Robert Half</a>）</span></li>
+<li><b><a href="https://www.mercor.com/experts/">Mercor</a> · AfterQuery · <a href="https://www.opentrain.ai/">OpenTrain AI</a></b><span>CAD・建築の専門家としてAI評価。時給70〜100ドル前後。Outlier は時給15〜35ドルと低め</span></li>
+<li><b>Pasona N.A. など日英人材会社</b><span>サンノゼ。日系企業の現地拠点への入口</span></li>
+<li><b>在サンフランシスコ日本国総領事館</b><span>現地職員を定期募集（2026年分は締切済み）。SF に毎日出勤</span></li>
+</ul></div>
+<div><h3>イベント（2027年）</h3><ul>
+<li><b>1月11日 · Japan Night 2027</b><span><a href="https://www.usajapan.org/event-calendar/">Japan Society of Northern California</a></span></li>
+<li><b>1月中旬 · JCCNC 新年会</b><span>北カリフォルニア日本商工会議所。2026年は1月17日、2027年の日付は未確認</span></li>
+<li><b>毎月 · SF Hardware Meetup</b><span>1万500人超。ロボット・チップ・製造がテーマ（<a href="https://luma.com/sf-hardware-meetup">Luma</a>）</span></li>
+<li><b>2月 · Santa Cruz Works New Tech 20周年</b><span>サンタクルーズのテック・ハード企業の集まり（<a href="https://santacruzworks.org/news">Santa Cruz Works</a>）</span></li>
+<li><b>2月中旬・2〜3月 · 日本のスタートアップ研修</b><span>JETRO Global Bootcamp（バークレー）、J-StarX シリコンバレー研修</span></li>
+<li><b>3月30日〜4月2日 · LIFT Summit</b><span>モントレー会議場。航空モビリティ・ドローン（<a href="https://santacruzworks.org/our-events">Santa Cruz Works</a>）</span></li>
+<li><b>5月以降</b><span>Santa Cruz Launchpad（例年5月、就職フェア付き）、LA Career Forum（5月15〜16日）、SF Design Week（例年6月）、Maker Faire Bay Area（9月24〜26日）</span></li>
+</ul></div>
+</div>
+<p class="s mute" style="margin-top:14px">通勤：サリナス駅の Amtrak Coast Starlight は上下とも1日1本、サンノゼ行き連絡バスは13時発（<a href="https://tamcmonterey.specialdistrict.org/files/bd11f9335/TAMC+RPC+6-1-26+Salinas+Train+Station+Existing+Services.pdf">TAMC</a>）。ギルロイ〜サリナスの Caltrain 延伸は「2027年」とされるが用地取得の期限が2028年5月まで延びており当てにできない。出社日数は Figure AI 週5日、Woven by Toyota 週3日、Panasonic Well 月・水など会社ごとに大きく違う。</p>
+</div>
+</section>
+
+<section class="band" id="resume">
+<div class="wrap">
+<h2>応募前に直すこと：「ビザが要る人」と誤解されないようにする</h2>
+<p>日本と中国の職歴しかない応募者は、ビザ支援が必要だと思い込まれて最初に外されやすい。H-1B は2026年に手数料と抽選方式が揺れており（10万ドルの手数料は6月に連邦地裁が無効化、控訴は継続中）、「支援不要」は小さな会社ほど効く強み。</p>
+<ol class="fix">
+<li><b>就労資格を冒頭に一行で書く</b>永住権カードを取得済みなら、「審査中（in process）」の書き方をやめてこの一行に差し替える。応募フォームでは「米国で働く資格があるか」に Yes、「将来ビザ支援が必要か」に No。<br><code id="wa">Work Authorization: U.S. Permanent Resident — no sponsorship required</code><br><button class="copy" id="cp" type="button">この一行をコピー</button></li>
+<li><b>所在地と電話番号を米国のものに</b>「Based in Tokyo · Relocating to Monterey」は、移住後は「Monterey, CA」に。日本の電話番号は米国の番号に替える。LinkedIn の所在地はベイエリアにすると検索に載りやすい。</li>
+<li><b>肩書きを求人の言葉に合わせる</b>「Design Engineer / NPI &amp; Design Program Manager」のように、DFM、NPI、CMF、supplier management、Rhino/Grasshopper、Fusion 360 など求人票の言葉を本文にも入れる。ATS（応募書類の自動振り分け）は1段組の書式が読みやすい。</li>
+<li><b>ポートフォリオは事例2〜4件</b>各事例を「課題→自分の役割→スケッチ・CAD・試作→量産・DFMの判断→結果（台数、コスト、リードタイム）」で見せる。日中の工場との調整を1件、Fab Lab の教育を1件。AIを使った作業の流れも2026年は加点。</li>
+<li><b>Fab Academy の書き方</b>「Education / Certifications」に一行の説明を添えて書き、MIT の学位と誤解される書き方は避ける。写真・生年月日・国籍は載せない。</li>
+<li><b>英語で話せる推薦者を2〜3人</b>米国では内定直前にリファレンス（前職の上司などへの電話確認）がよくある。日本・中国の元上司や取引先に早めに頼んでおく。</li>
+</ol>
+</div>
+</section>
+
+<section class="band" id="caveats">
+<div class="wrap">
+<h2>確度と出典：求人は「空席の証明」ではなく「採用傾向の証拠」</h2>
+<ul class="cav">
+<li>調査では雇用主の採用ページや記事を直接開けず、検索結果の要約と第三者の求人サイト（Indeed、Teal、Built In など）の転載に基づいている。給与と掲載日は転載元の記述のまま。</li>
+<li>情報源が1つだけ・食い違いがあるもの：Physical Intelligence の資金調達（匿名情報源）、Apple の家具デザイナー採用、Joby の商業運航の時期、Meshy の本社所在地、防衛テックの投資額、州の ADU 許可件数。</li>
+<li>条件があいまいなもの：CSUMB のメイカースペース職が学内限定か、Studio Schicketanz の求人の勤務地（カーメルかロサンゼルスか）、Intuitive のシニアID職の給与（低すぎるように見える）。</li>
+<li>一般的な理解に基づき原典未確認：永住権者が ITAR 業務に就けること、私立校に教員免許が不要なこと。家具関税の2027年1月引き上げは2度目の延期報道が見つからず予定どおりと見なした。</li>
+<li>調べきれていない対象：Fox Factory、Poly/HP（サンタクルーズ）、York School、Google のハード部門の2026年の状況、Logitech、Nvidia のロボティクス採用、日立・村田製作所など日系の拠点、日本語の求人サイト（ライトハウス、Daijob）。</li>
+<li>海軍大学院（NPS）の研究職の多くは米国市民権が必要。国防総省外国語学校（DLIFLC）は永住権者も応募できるが、中国語講師に HSK4 では足りない可能性が高い。</li>
+</ul>
+<h3 style="margin-top:22px">出典</h3>
+<ol id="src"><li><a href="https://www.designnews.com/business/happy-holidays-you-ve-been-let-go">Design News</a></li>
+<li><a href="https://robobrief.tech/blog/robotics-vc-funding-2026-record-surge/">RoboBrief</a></li>
+<li><a href="https://www.currence.ai/reports/climate-tech-investment-trends-h1-2026">Currence</a></li>
+<li><a href="https://news.bgov.com/daily-labor-report/ai-boom-leaves-many-bay-area-tech-workers-behind-bgov-labor">Bloomberg Government</a></li>
+<li><a href="https://edd.ca.gov/en/about_edd/news_releases_and_announcements/unemployment-October-2026/">EDD</a></li>
+<li><a href="https://pitchbook.com/news/reports/q3-2026-climate-tech-report-abundant-megadeals-for-datacenter-adjacent-climate-technologies">PitchBook</a></li>
+<li><a href="https://mlq.ai/news/defense-tech-venture-funding-hit-a-record-379-billion-last-quarter-and-some-investors-see-2021-again/">mlq.ai（Fortune記事の要約）</a></li>
+<li><a href="https://www.bls.gov/ooh/arts-and-design/industrial-designers.htm">BLS</a></li>
+<li><a href="https://www.fastcompany.com/91543989/ai-in-design-design-jobs-2026">Fast Company</a></li>
+<li><a href="https://vizcom.com/blog/announcing-our-series-b">Vizcom</a></li>
+<li><a href="https://hiringlab.org/2026/02/19/february-2026-labor-market-update-new-year-same-resolutions/">Indeed Hiring Lab</a></li>
+<li><a href="https://www.kickresume.com/en/press/job-hunt-calendar/">Kickresume</a></li>
+<li><a href="https://www.thedroneu.com/blog/archer-closes-boeing-wisk-insitu-skygrid-acquisition-20-percent-workforce-cut/">TheDroneU</a></li>
+<li><a href="https://labormarketinfo.edd.ca.gov/file/lfmonth/sali$pds.pdf">EDD Salinas MSA</a></li>
+<li><a href="https://www.bls.gov/regions/west/news-release/2026/occupationalemploymentandwages_salinas_20260709.htm">BLS</a></li>
+<li><a href="https://www.eweek.com/news/news-1x-california-factory-neo-humanoid-robot/">eWeek</a></li>
+<li><a href="https://www.notateslaapp.com/news/4866/tesla-optimus-delivery-late-2027-hands-ai-problems">Not a Tesla App</a></li>
+<li><a href="https://siliconangle.com/2026/12/16/physical-intelligence-a-startup-building-ai-brains-for-real-world-robots-raises-1-5b-in-funding/">SiliconANGLE</a></li>
+<li><a href="https://siliconangle.com/2026/08/20/muon-space-raises-250m-at-1-5b-valuation-to-scale-satellite-output/">SiliconANGLE</a></li>
+<li><a href="https://pv-magazine-usa.com/2026/08/03/antora-raises-550-million-for-u-s-made-thermal-battery-storage">pv magazine USA</a></li>
+<li><a href="https://nam.org/battery-maker-antora-expands-to-meet-soaring-demand/">NAM</a></li>
+<li><a href="https://www.manufacturingdive.com/news/skydio-35b-drone-united-states-expansion-skyforge/818398/">Manufacturing Dive</a></li>
+<li><a href="https://texaslawbook.net/more-solar-companies-face-strain-despite-growing-demand-for-electricity">Texas Lawbook</a></li>
+<li><a href="https://adsknews.autodesk.com/en/pressrelease/autodesk-advances-agentic-ai-in-its-three-industry-clouds/">Autodesk</a></li>
+<li><a href="https://www.cgchannel.com/2026/01/autodesk-lays-off-a-further-1000-staff/">CG Channel</a></li>
+<li><a href="https://ventureburn.com/caddi-raises-114-million-to-build-ai-factory-platform/">Ventureburn</a></li>
+<li><a href="https://finance.yahoo.com/technology/ai/articles/meshy-raises-nearly-400-million-150000338.html">Yahoo Finance</a></li>
+<li><a href="https://www.prnewswire.com/news-releases/higharc-raises-95m-series-c-to-scale-ai-for-homebuilding-302814598.html">PR Newswire</a></li>
+<li><a href="https://www.imersian.com/blog/best-3d-product-configurators-furniture">Imersian</a></li>
+<li><a href="https://www.strtrade.com/trade-news-resources/str-trade-report/january/tariff-increase-delayed-on-furniture-kitchen-cabinets-vanities">STR Trade Report</a></li>
+<li><a href="https://npr.org/2026/02/21/g-s1-110987/supreme-court-tariffs-refunds">NPR</a></li>
+<li><a href="https://www.morningstar.com/news/business-wire/20261119434480/williams-sonoma-inc-announces-strong-third-quarter-2026-results">Morningstar/Business Wire</a></li>
+<li><a href="https://www.morningstar.com/news/business-wire/20261210816024/rh-reports-third-quarter-fiscal-2026-results">Morningstar/Business Wire</a></li>
+<li><a href="https://businessofhome.com/articles/want-to-launch-a-lighting-collection-in-3-months-gantri-can-help">Business of Home</a></li>
+<li><a href="https://thenextweb.com/news/apple-design-team-crisis-ternus-ceo-rebuild">The Next Web</a></li>
+<li><a href="https://www.macobserver.com/news/apple-rebuilding-design-team-senior-departures/">The Mac Observer</a></li>
+<li><a href="https://www.cnbc.com/2026/01/13/meta-lays-off-vr-employees-underscoring-zuckerbergs-pivot-to-ai.html">CNBC</a></li>
+<li><a href="https://www.refolk.ai/blog/amazon-devices-layoffs-lab126-90-day-window">Refolk</a></li>
+<li><a href="https://dailyaibrief.com/news/openai-will-not-unveil-jony-ive-device-2026-5EUbh9jc">Daily AI Brief</a></li>
+<li><a href="https://careers.intuitive.com/jp/jobs/744000147351449/JOB218726/industrial-designer-2/">Intuitive</a></li>
+<li><a href="https://www.tctmagazine.com/desktop-metal-files-for-chapter-11-bankruptcy/">TCT Magazine</a></li>
+<li><a href="https://www.festool.com/press/company-news/2026-shaper">Festool</a></li>
+<li><a href="https://www.voxelmatters.com/xometry-posts-record-q3-revenue-of-252-million-and-raises-2026-outlook/">VoxelMatters</a></li>
+<li><a href="https://3dprint.com/317510/fictiv-sold-to-japans-misumi-for-350-million/">3DPrint.com</a></li>
+<li><a href="https://aia.org/resource-center/abi-november-2026-architecture-firm-billings-decline-modestly-slower-pace">AIA</a></li>
+<li><a href="https://www.fastcompany.com/91326863/ideo-hires-a-new-ceo-michael-peng">Fast Company</a></li>
+<li><a href="https://www.whipsaw.com/open-position/industrial-designer">Whipsaw</a></li>
+<li><a href="https://techcrunch.com/2026/02/20/lucid-motors-slashes-12-of-its-workforce-as-it-seeks-profitability/">TechCrunch</a></li>
+<li><a href="https://www.manufacturingdive.com/news/lucid-motors-laying-off-18-of-us-workforce-coo-resigns/823645/">Manufacturing Dive</a></li>
+<li><a href="https://www.boardroomalpha.com/sec/chpt-8-k-2026-07-31-0001777393-26-000057">Boardroom Alpha</a></li>
+<li><a href="https://www.seattletimes.com/business/boeing-aerospace/archer-cuts-20-of-staff-days-after-acquiring-boeing-subsidiaries/">Seattle Times</a></li>
+<li><a href="https://aviationa2z.com/index.php/2026/12/08/archer-aviation-targets-190-million-savings-with-432-job-cuts-after-boeing-acquisition/">Aviation A2Z</a></li>
+<li><a href="https://backyardadu.net/statistics/">backyardadu.net</a></li>
+<li><a href="https://www.inman.com/2026/07/20/boxabl-nasdaq-publicly-traded-tiny-home-modular/">Inman</a></li>
+<li><a href="https://www.construction-physics.com/p/reading-list-11282026">Construction Physics</a></li>
+<li><a href="https://www.vallejosun.com/vallejo-modular-home-manufacturer-to-close-laying-off-all-employees/">Vallejo Sun</a></li>
+<li><a href="https://thehdpost.com/2025/07/15/air-taxi-company-expands-production-in-california-plans-to-add-hundreds-of-full-time-jobs/">The HD Post</a></li>
+<li><a href="https://www.jobyaviation.com/news/joby-expands-manufacturing-capacity/">Joby</a></li>
+<li><a href="https://www.santacruzworks.org/news/what-happened-to-our-2026-companies-to-watch">Santa Cruz Works</a></li>
+<li><a href="https://www.agri-pulse.com/articles/24384-reservoir-farms-opens-ag-tech-proving-ground-in-salinas">Agri-Pulse</a></li>
+<li><a href="https://www.wga.com/press-releases/western-growers-announces-1-5-million-three-year-partnership-with-reservoir-farms/">Western Growers</a></li>
+<li><a href="https://www.hydro-international.com/content/event/oceans-2026-monterey">Hydro International</a></li>
+<li><a href="https://www.bizjournals.com/sanjose/news/2025/11/18/middlebury-institute-monterey-layoffs-closure.html">Silicon Valley Business Journal</a></li>
+<li><a href="https://slator.com/middlebury-finds-buyer-localization-program/">Slator</a></li>
+<li><a href="https://news.vanderbilt.edu/2026/01/13/vanderbilt-university-to-establish-full-time-academic-campus-in-san-francisco">Vanderbilt News</a></li>
+<li><a href="https://www.aljazeera.com/economy/2026/12/16/japans-yen-continues-slide-nearing-low-that-triggered-intervention">Al Jazeera</a></li>
+<li><a href="https://www.jetro.go.jp/usa/topics/rfp-jic-2026.html">JETRO</a></li>
+<li><a href="https://sg.startupgrind.com/j-starx-ai-gtm-support-course-2026-27">Startup Grind</a></li>
+<li><a href="https://www.jetro.go.jp/ext_images/services/jstarx/pdf/2026/global_bootcamp_kanto_en.pdf">JETRO</a></li>
+<li><a href="https://www.businesswire.com/news/home/20260728964387/en/">Business Wire</a></li>
+<li><a href="https://www.builtinsf.com/job/senior-npi-program-manager/10344845">Built In SF</a></li>
+<li><a href="https://www.career.com/job/1x-technologies-as/npi-project-manager/j202603171735063687981">career.com</a></li>
+<li><a href="https://jobs.thrivecap.com/companies/physical-intelligence/jobs/89259071-npi-technical-program-manager">Thrive Capital</a></li>
+<li><a href="https://job-boards.greenhouse.io/figureai/jobs/4396648006">Greenhouse</a></li>
+<li><a href="https://www.bloomberg.com/graphics/2026-vietnam-trump-tariffs-supply-chain/">Bloomberg</a></li>
+<li><a href="https://www.yankodesign.com/?p=181560">Yanko Design</a></li>
+<li><a href="https://www.designreview.byu.edu/collections/how-to-create-a-design-portfolio-that-drastically-improves-your-job-prospects">BYU Design Review</a></li>
+<li><a href="https://www.shrm.org/topics-tools/news/appeals-court-blocks-100k-h1b-fee">SHRM</a></li>
+<li><a href="https://www.gtlaw.com/en/insights/2026/2/uscis-finalizes-wage-weighted-h-1b-cap-selection-rule-effective-feb-27-2026">Greenberg Traurig</a></li>
+<li><a href="https://hireflow.net/blog/how-to-list-work-authorization-on-a-us-resume-best-wording">Hireflow</a></li>
+<li><a href="https://uscis.gov/i-9-central/61-lawful-permanent-residents-lpr">USCIS</a></li>
+<li><a href="https://careers.insidehighered.com/job/3542282/faculty-associate-research-ad-3-5-/">Inside Higher Ed</a></li>
+<li><a href="https://www.usajobs.gov/job/460282600">USAJOBS</a></li>
+<li><a href="https://www.bls.gov/oes/2023/may/oes271021.htm">BLS</a></li>
+<li><a href="https://tamcmonterey.specialdistrict.org/files/bd11f9335/TAMC+RPC+6-1-26+Salinas+Train+Station+Existing+Services.pdf">TAMC</a></li>
+<li><a href="https://tamcmonterey.specialdistrict.org/files/652166184/TAMC+RPC+Caltrans+Updates+20260803.pdf">TAMC/Caltrans</a></li>
+<li><a href="https://catc.ca.gov/-/media/ctc-media/documents/ctc-meetings/2026/2026-08/158-2-8v7-a11y.pdf">CTC</a></li>
+<li><a href="https://job-boards.greenhouse.io/figureai/jobs/4652384006">Greenhouse</a></li>
+<li><a href="https://builtin.com/job/staff-ml-platform-engineer-ad-adas/7722890">Built In</a></li>
+<li><a href="https://job-boards.greenhouse.io/panasonicwell/jobs/4494356005">Greenhouse</a></li>
+<li><a href="https://www.trulia.com/average-rent-market-trends/monterey-ca/">Trulia</a></li>
+<li><a href="https://freehire.me/jobs/senior-exhibition-developer-monterey-bay-aquarium-6ynxygci">freehire</a></li>
+<li><a href="https://www.tealhq.com/job/exhibit-prototyping-engineer_bf42ddae-00a0-4990-aa35-d72c7b5e8a48">Teal</a></li>
+<li><a href="https://www.tealhq.com/job/senior-exhibit-fabricator_982ee29d-ae6b-42c6-8750-2454f5747930">Teal</a></li>
+<li><a href="https://www.ziprecruiter.com/c/Monterey-Bay-Aquarium/Job/Director-of-Exhibition-Design/-in-Monterey,CA?jid=9aeed7ddfc48119b">ZipRecruiter</a></li>
+<li><a href="https://www.career.com/job/california-state-university-monterey-bay/makerspace-coordinator/j202604080102580871781">Career.com</a></li>
+<li><a href="https://careers.csumb.edu/en-us/job/535369/mechatronics-engineering-instructional-support-technician">CSUMB</a></li>
+<li><a href="https://jobs.sfsu.edu/cw/en-us/job/557057/school-of-engineering-instructional-support-technician">SFSU</a></li>
+<li><a href="https://jobs.hardwarefyi.com/jobs/joby-aviation-composite-rapid-development-technician">hardwarefyi</a></li>
+<li><a href="https://www.indeed.com/q-joby-aviation-composite-engineering-jobs.html">Indeed</a></li>
+<li><a href="https://www.santacruzworks.org/news/joby-heron-power-lead-launchpad-2026-hiring-lineup">Santa Cruz Works</a></li>
+<li><a href="https://www.edjoin.org/Home/JobPosting/2249222">EdJoin</a></li>
+<li><a href="https://www.edjoin.org/Home/JobPosting/2218192">EdJoin</a></li>
+<li><a href="https://www.edjoin.org/Home/JobPosting/2207884">EdJoin</a></li>
+<li><a href="https://www.mbari.org/about/careers/job-openings/">MBARI</a></li>
+<li><a href="https://businessofhome.com/jobs/senior-interior-designer-4b401347-c8a5-42c1-b114-54239dab24f7">Business of Home</a></li>
+<li><a href="https://eurostaffs.org/job/interior-designer-lewis-builders">Eurostaffs</a></li>
+<li><a href="https://samirobotics.com/en/news/agsharks-2026-reservoir-vc-commitment">Sami Robotics</a></li>
+<li><a href="https://builtin.com/job/instructor-visual-ux-ui-design/6286776">Built In</a></li>
+<li><a href="https://www.cccco.edu/About-Us/Chancellors-Office/Divisions/Educational-Services-and-Support/What-we-do/Educational-Programs-and-Professional-Development/Minimum-Qualifications">CCCCO</a></li>
+<li><a href="https://www.tealhq.com/job/computer-aided-manufacturing-instructor_7ea1a965f328b34142642b9a2dd29d6206e1e">Teal</a></li>
+<li><a href="https://jobs.recruiter.com/jobs/13791367622-senior-industrial-designer-gravel-bikes">Recruiter.com</a></li>
+<li><a href="https://bicycleretailer.com/industry-news/2025/05/29/specialized-expands-morgan-hill-footprint-relocates-colorado-employees">Bicycle Retailer</a></li>
+<li><a href="https://www.warnfirehose.com/layoffs/company/specialized-bicycle">WARN Firehose</a></li>
+<li><a href="https://www.indeed.com/viewjob?jk=31ea9045e3ddc4e0">Indeed</a></li>
+<li><a href="https://justidjobs.com/jobs/fd0d2a97-b1f1-435b-b850-6dd13561c8ef">Just ID Jobs</a></li>
+<li><a href="https://jobs.apple.com/da-dk/details/200393115/computational-designers-industrial-design-group?team=DESGN">Apple</a></li>
+<li><a href="https://jobs.apple.com/en-in/details/200542836/spatial-and-fixture-designer">Apple</a></li>
+<li><a href="https://www.higheredjobs.com/admin/details.cfm?JobCode=179445009">HigherEdJobs</a></li>
+<li><a href="https://www.higheredjobs.com/admin/details.cfm?JobCode=179549533&amp;Title=BELS+Teaching+Lab+Junior+Engineer">HigherEdJobs</a></li>
+<li><a href="https://www.tealhq.com/job/r-d-fabricator_7ea1a6c6d3b708faf01e53219fca5f04636c5">Teal</a></li>
+<li><a href="https://jobs.recruiter.com/jobs/11937199222-senior-program-manager-sw-hw">Recruiter.com</a></li>
+<li><a href="https://theorg.com/org/universal-audio/jobs/vice-president-of-enginee-9434216c">The Org</a></li>
+<li><a href="https://www.thetech.org/careers">The Tech</a></li>
+<li><a href="https://ats.rippling.com/the-tech/jobs/c988badb-b102-47d5-8928-fba66b4e96a3">Rippling</a></li>
+<li><a href="https://jobs.generalcatalyst.com/companies/cobot-2-78ddc5fe-4d32-40b2-83f1-bcca662b07a6/jobs/95135982-mechanical-engineer-product-design">General Catalyst</a></li>
+<li><a href="https://www.ihireengineering.com/jobs/view/486736669">iHire</a></li>
+<li><a href="https://www.career.com/job/honda-research-institute-usa-inc/robotics-engineer-manipulation-systems-and-deployment/j202605131515287320808">career.com</a></li>
+<li><a href="https://www.bisnow.com/news/san-francisco/industrial/archer-aviation-leases-501k-sf-tech-campus-near-san-jose-135447">Bisnow</a></li>
+<li><a href="https://bicycleretailer.com/industry-news/2026/05/07/specialized-unveils-drastic-price-reduction-plan-retailers-turbo-levo">Bicycle Retailer</a></li>
+<li><a href="https://bicycleretailer.com/industry-news/2026/09/03/sinyard-resumes-ceo-position-specialized-landgraf-steps-down">Bicycle Retailer</a></li>
+<li><a href="https://www.monster.com/job-openings/prototype-fabricator-sunnyvale-ca--e438e127-8c37-4f75-bc86-df7395e20b84">Monster</a></li>
+<li><a href="https://www.cdm.org/?p=189">cdm.org</a></li>
+<li><a href="https://members.svcentralchamber.com/list/member/maker-nexus-21919">SV Central Chamber</a></li>
+<li><a href="https://www.fictiv.com/articles/fictiv-officially-joins-misumi">Fictiv</a></li>
+<li><a href="https://www.dezeen.com/2026/02/04/zomuzi-gantri-the-shop-san-franscisco/">Dezeen</a></li>
+<li><a href="https://www.indeed.com/q-william-sonoma-product-development-jobs.html">Indeed</a></li>
+<li><a href="https://careers.playstation.com/senior-design-program-manager-ux-design/job/5764754004">PlayStation</a></li>
+<li><a href="https://jobs.anitab.org/companies/sony-interactive-entertainment-2/jobs/83038917-manager-ux-design-connect">AnitaB</a></li>
+<li><a href="https://jobs.lever.co/tri/?workplaceType=hybrid">Lever</a></li>
+<li><a href="https://wellfound.com/zoox">Wellfound</a></li>
+<li><a href="https://www.academicjobs.com/university-jobs/lab-services-manager-stanford-ca/547096">AcademicJobs</a></li>
+<li><a href="https://www.tealhq.com/job/i-lab-shop-manager_7ea1a86ebc6d458e01b2c5ea601b99afde089">Teal</a></li>
+<li><a href="https://aquent.com/find-work/209494">Aquent</a></li>
+<li><a href="https://www.dice.com/job-detail/0ae73b1a-766b-4130-a5a8-2c9b80908d62">Dice</a></li>
+<li><a href="https://www.roberthalf.com/us/en/insights/research/marketing-and-creative-salary-trends">Robert Half</a></li>
+<li><a href="https://www.vcpost.com/articles/130918/20261112/mercor-raises-750-million-20-billion-valuation-doubling-its-worth-just-over-year.htm">VCPost</a></li>
+<li><a href="https://www.mercor.com/experts/">Mercor</a></li>
+<li><a href="https://origindatapartners.com/guides/ai-training-pay-rates">Origin Data Partners</a></li>
+<li><a href="https://www.indeed.com/q-cad-modeling-jobs.html">Indeed</a></li>
+<li><a href="https://www.opentrain.ai/jobs/cad-design-expert--cmwapj0vr00a008l6v38guej3/">OpenTrain AI</a></li>
+<li><a href="https://medium.com/@automation.labs/mercor-vs-outlier-vs-dataannotation-in-2026-the-real-hourly-pay-d2da1c0f56ba">Medium</a></li>
+<li><a href="https://jobs.recruiter.com/jobs/11934434815-administrative-assistant-japanese-bilingual-job-num">Recruiter.com</a></li>
+<li><a href="https://www.sf.us.emb-japan.go.jp/itpr_en/26_0701.html">在サンフランシスコ日本国総領事館</a></li>
+<li><a href="https://www.usajapan.org/event-calendar/">Japan Society of Northern California</a></li>
+<li><a href="https://www.sf.us.emb-japan.go.jp/itpr_en/26_0117.html">在サンフランシスコ日本国総領事館</a></li>
+<li><a href="https://luma.com/sf-hardware-meetup">Luma</a></li>
+<li><a href="https://santacruzworks.org/our-events">Santa Cruz Works</a></li>
+<li><a href="https://santacruzworks.org/news">Santa Cruz Works</a></li>
+<li><a href="https://core77.com/posts/24791/Introducing-the-New-IDSA-Job-Board-Powered-by-Coroflot">Core77</a></li>
+<li><a href="https://careers.nais.org/jobs/education/4-year-degree/state_province/california/level/faculty/type/full-time">NAIS</a></li>
+<li><a href="https://edtechrecruiting.com/node/9200">EdTech Recruiting</a></li>
+<li><a href="https://groups.google.com/g/bay-area-maker-educators/c/Xc7FgYVWneg">Google Groups</a></li>
+<li><a href="https://groups.google.com/g/jetwitjobs/c/thE9xBJBx9I">JETwit Jobs</a></li>
+<li><a href="https://www.ctc.ca.gov/credentials/leaflets/cl-888/">CTC</a></li></ol>
+<footer><p style="margin-top:20px">2026年12月21日時点のリサーチ。業界の状況や求人は変わるため、応募前に必ず各組織の公式ページを確認してください。</p></footer>
+</div>
+</section>
+</main>
+
+<script>
+new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true});
+</script>
+<script>
+{
+const SEC={hardware:'ハードウェア・ロボティクス',design:'デザイン事務所・家具・建築',exhibit:'展示・ミュージアム',aec3d:'CAD・3D AI・建設テック',fab:'デジタル製造・3Dプリント',edu:'教育・メイカースペース',mobility:'気候・航空宇宙・モビリティ',research:'研究機関',agtech:'アグテック',japan:'日系・日米エコシステム',gig:'派遣・AI案件・フリーランス',public:'行政・公共'};
+const WORK={onsite:'出社',hybrid:'ハイブリッド',remote:'リモート',mixed:'職種による'};
+const ZONES=[{k:'monterey',a:0,b:30,l:'地元',ll:'地元（〜30分）'},{k:'santacruz',a:30,b:65,l:'SC・ギルロイ',ll:'サンタクルーズ・ギルロイ'},{k:'southbay',a:65,b:105,l:'南ベイ',ll:'南ベイ'},{k:'north',a:105,b:170,l:'SF方面',ll:'ペニンシュラ・SF・イーストベイ'},{k:'remote',l:'リモート',ll:'リモート'}];
+const PLACES=[['Monterey',0,0],['Santa Cruz',55,1],['San Jose',80,0],['Palo Alto',100,1],['SF',140,0]];
+const MAXM=170, FITR={A:0,B:1,C:2};
+let orgs=[];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const url=u=>/^https?:\/\//i.test(String(u||''))?esc(u):'';
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,'')}catch(e){return '出典'}};
+const zoneOf=o=>ZONES.some(z=>z.k===o.zone)?o.zone:(o.drive==null?'remote':'north');
+
+const secSel=$('#sec');
+secSel.insertAdjacentHTML('beforeend',Object.entries(SEC).map(([k,v])=>`<option value="${k}">${v}</option>`).join(''));
+
+function state(){
+  const z=document.querySelector('input[name=zone]:checked');
+  return {zone:z?z.value:'all',q:$('#q').value.trim().toLowerCase(),sec:secSel.value,fit:$('#fit').value,work:$('#work').value,sort:$('#sort').value};
+}
+function card(o){
+  const d=o.drive==null?'リモート':`車で約${o.drive}分`;
+  const roles=(o.roles||[]).map(r=>`<span>${esc(r)}</span>`).join('');
+  const rows=[['給与',o.pay,'pay'],['採用',o.signal],['動向',o.news],['注意',o.caution]].filter(r=>r[1]).map(r=>`<dt>${r[0]}</dt><dd${r[2]?' class="pay"':''}>${esc(r[1])}</dd>`).join('');
+  const links=[o.careers&&url(o.careers)?`<a href="${url(o.careers)}">採用ページ</a>`:'',...(o.sources||[]).slice(0,3).filter(u=>url(u)).map(u=>`<a href="${url(u)}">${esc(host(u))}</a>`)].join('');
+  return `<article class="org" id="o-${esc(o._id)}"><header><div><h3>${esc(o.name)}${o.verified===false?'<span class="flag">未確認</span>':''}</h3><div class="meta">${esc(o.city)} · ${d} · ${esc(SEC[o.sector]||o.sector)} · ${esc(WORK[o.work]||'')}</div></div><span class="fit ${esc(o.fit)}" title="適合度 ${esc(o.fit)}">${esc(o.fit)}</span></header><p>${esc(o.what)}</p><p class="why"><b>合う理由</b>　${esc(o.why)}</p>${roles?`<div class="chips">${roles}</div>`:''}${rows?`<dl>${rows}</dl>`:''}${links?`<div class="links">${links}</div>`:''}</article>`;
+}
+function filtered(s){
+  let r=orgs.filter(o=>(s.zone==='all'||zoneOf(o)===s.zone)&&(!s.sec||o.sector===s.sec)&&(!s.work||o.work===s.work)&&(!s.fit||(s.fit==='A'?o.fit==='A':o.fit!=='C')));
+  if(s.q)r=r.filter(o=>[o.name,o.city,o.what,o.why,(o.roles||[]).join(' '),o.signal,o.news,o.caution,SEC[o.sector]].join(' ').toLowerCase().includes(s.q));
+  const dv=o=>o.drive==null?999:o.drive;
+  const by={fit:(a,b)=>(FITR[a.fit]??3)-(FITR[b.fit]??3)||dv(a)-dv(b)||a.name.localeCompare(b.name),drive:(a,b)=>dv(a)-dv(b)||(FITR[a.fit]??3)-(FITR[b.fit]??3),name:(a,b)=>a.name.localeCompare(b.name)};
+  return r.sort(by[s.sort]||by.fit);
+}
+function render(){
+  const s=state(), r=filtered(s);
+  $('#count').textContent=`${r.length}件を表示（全${orgs.length}件）`;
+  $('#list').innerHTML=r.length?r.map(card).join(''):'<p class="mute">条件に合う組織がありません。条件を減らしてください。</p>';
+  document.querySelectorAll('#read button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.z===s.zone)));
+}
+function readout(){
+  $('#total').textContent=orgs.length;
+  $('#read').innerHTML=ZONES.map(z=>{const g=orgs.filter(o=>zoneOf(o)===z.k);const a=g.filter(o=>o.fit==='A').length;return `<button type="button" data-z="${z.k}" aria-pressed="false"><span>${z.ll}</span><b>${g.length}</b><em>A ${a}</em></button>`}).join('');
+}
+const track=$('#track'), axis=$('#axis');
+function draw(){
+  if(!orgs.length)return;
+  const W=track.clientWidth, remW=Math.max(70,Math.round(W*.14)), gap=14, mapW=W-remW-gap;
+  const x=m=>Math.min(m,MAXM)/MAXM*mapW;
+  const step=W<520?8:10;
+  track.style.setProperty('--d',(step-2)+'px');
+  const nc=Math.max(1,Math.floor(mapW/step)), hts=new Array(nc).fill(0);
+  const srt=(a,b)=>(FITR[a.fit]??3)-(FITR[b.fit]??3);
+  let maxRows=0, dots=[];
+  orgs.filter(o=>zoneOf(o)!=='remote'&&o.drive!=null).sort((a,b)=>a.drive-b.drive||srt(a,b)).forEach(o=>{
+    const c0=Math.min(nc-1,Math.max(0,Math.round(x(o.drive)/step)));
+    let best=c0,cost=hts[c0];
+    for(let k=1;k<=8;k++)for(const c of [c0-k,c0+k]){if(c<0||c>=nc)continue;const v=hts[c]+k*.55;if(v<cost){cost=v;best=c}}
+    const r=hts[best]++;maxRows=Math.max(maxRows,r+1);dots.push([best*step,r,o]);
+  });
+  const rem=orgs.filter(o=>zoneOf(o)==='remote'||o.drive==null);
+  const rc=Math.max(1,Math.floor((remW-8)/step));
+  rem.sort(srt).forEach((o,i)=>{const c=i%rc,r=Math.floor(i/rc);maxRows=Math.max(maxRows,r+1);dots.push([mapW+gap+4+c*step,r,o])});
+  const H=Math.max(150,maxRows*step+70);
+  track.style.height=H+'px';
+  const zb=ZONES.filter(z=>z.k!=='remote').map(z=>`<button class="zone" tabindex="-1" data-z="${z.k}" style="left:${x(z.a)}px;width:${x(z.b)-x(z.a)}px"></button>`).join('')+`<button class="zone" tabindex="-1" data-z="remote" style="left:${mapW+gap/2}px;width:${remW+gap/2}px"></button>`;
+  const pl=PLACES.map(([n,m,row])=>`<span class="place" style="left:${Math.max(24,x(m))}px;top:${row*18}px">${n}</span>`).join('');
+  const px=x(90), flip=px>W*.6;
+  const ptr=`<div class="ptr${flip?' flip':''}" style="left:${px}px;top:36px"><span>90分：毎日通える上限の目安</span></div>`;
+  const ds=dots.map(([dx,r,o])=>`<span class="dot ${esc(o.fit)}" title="${esc(o.name)}" style="left:${dx}px;bottom:${r*step+4}px"></span>`).join('');
+  track.innerHTML=zb+pl+ptr+ds;
+  const ticks=[0,30,60,90,120,150].map(m=>`<span class="t" style="left:${x(m)}px"></span><span class="tl" style="left:${Math.max(8,x(m))}px">${m}分</span>`).join('');
+  const zl=ZONES.filter(z=>z.k!=='remote').map(z=>`<span class="zl" style="left:${(x(z.a)+x(z.b))/2}px">${z.l}</span>`).join('')+`<span class="zl" style="left:${mapW+gap+remW/2}px">リモート</span>`;
+  axis.innerHTML=ticks+zl;
+}
+function pick(z,scroll){
+  const el=document.getElementById('z-'+z);
+  if(el){el.checked=true;el.dispatchEvent(new Event('change',{bubbles:true}))}
+  render();
+  if(scroll)document.getElementById('dir').scrollIntoView();
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('#read button,#track .zone');
+  if(b)pick(b.dataset.z,true);
+});
+document.querySelector('.filters').addEventListener('input',render);
+document.querySelector('.filters').addEventListener('change',render);
+$('#cp').addEventListener('click',async()=>{
+  const b=$('#cp');
+  try{await navigator.clipboard.writeText($('#wa').textContent);b.textContent='コピーしました'}catch(e){b.textContent='コピーできませんでした。手で選択してください'}
+  setTimeout(()=>b.textContent='この一行をコピー',2500);
+});
+addEventListener('claude:export',e=>e.detail.setRows('#list',orgs.map(o=>({'組織':o.name,'場所':o.city,'車の時間':o.drive==null?'リモート':`約${o.drive}分`,'業界':SEC[o.sector]||o.sector,'適合度':o.fit,'勤務形態':WORK[o.work]||'','内容':o.what,'合う理由':o.why,'狙う職種':(o.roles||[]).join(', '),'給与':o.pay||'','採用シグナル':o.signal||'','動向':o.news||'','注意':o.caution||'','確認':o.verified===false?'未確認':'2025–26年の情報源あり','採用ページ':o.careers||'','出典':(o.sources||[]).join(' ')}))));
+const ro=new ResizeObserver(draw);
+async function load(){
+  const L=$('#load');
+  try{
+    const res=await fetch('orgs.json');
+    if(!res.ok)throw new Error(res.status);
+    let txt;
+    if(res.body&&res.body.getReader){
+      const rd=res.body.getReader(),dec=new TextDecoder(),parts=[];let n=0;
+      for(;;){const {done,value}=await rd.read();if(done)break;n+=value.length;parts.push(dec.decode(value,{stream:true}));L.textContent=`組織データを読み込み中… ${Math.round(n/1024)} KB`}
+      parts.push(dec.decode());txt=parts.join('');
+    }else txt=await res.text();
+    orgs=JSON.parse(txt).map((o,i)=>({...o,_id:i}));
+    L.textContent='';
+    readout();render();ro.observe(track);
+  }catch(err){L.textContent='組織データを読み込めませんでした。ページを再読み込みしてください。'}
+}
+load();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
